@@ -1,0 +1,3156 @@
+# Raw UART boot log captured from Nokia G-2426G-A.
+# Machine-generated output; dedicated to the public domain (CC0 1.0).
+
+KGD IC
+Xtal:1
+DDR3 init.
+DRAMC init done.
+Calculate size.
+DRAM size=512MB
+Set new TRFC.
+ddr-1200
+
+7528DRAMC V1.8 (0)
+Press 'x' or 'b' key in 1 secs to enter or skip bootloader upgrade.
+
+
+EN7528 at Tue Jul 5 19:53:18 CST 2022 version 1.1 free bootbase
+
+Set SPI Clock to 40 Mhz
+spi_nand_probe: mfr_id=0x2c, dev_id=0x34
+Using Flash ECC.
+Detected SPI NAND Flash : _SPI_NAND_DEVICE_ID_MT29F4G01AD, Flash Size=0x20000000
+bmt pool size: 163
+BMT & BBT Init Success
+tclinux partition size = 0x1900000, real size = 0x1c50e7b
+tclinux partition size < its real size
+tclinux_slave partition size = 0x1900000, real size = 0xa678a977
+tclinux_slave partition size < its real size
+  GE Rext AnaCal Done! (5)(0x1b)
+ri_checksum_check: chksum2 new = e64c old = e633
+ri_get_ri_image: checksum error
+read sn error
+sn: 00000000
+ri_checksum_check: chksum2 new = e64c old = e633
+ri_get_ri_image: checksum error
+read OperatorID error =
+Press any key in 3 secs to enter boot command mode.
+ri_checksum_check: chksum2 new = e64c old = e633
+ri_get_ri_image: checksum error
+serial_disable_by_flag : read OperatorID error
+ri_checksum_check: chksum2 new = e64c old = e633
+ri_get_ri_image: checksum error
+read OpreatorID error =
+leave bootloader-image0_is_valid = 0
+leave bootloader-image1_is_valid = 1
+%commit = 1
+%next_active = 1
+%active = 1
+%image0_is_valid = 0
+%image1_is_valid = 1
+%boot_fail_num = 2
+#######select1  0x2a00000
+#######bootram_size 82760
+#######kernel_size 4307112
+#######rootfs_size 25196774
+75xx: 0x0
+Uncompressing [LZMA] ...  done.
+
+
+EN7528 at Tue Dec 27 17:15:43 CST 2022 version 1.1 free bootbase
+
+tclinux partition size = 0x1900000, real size = 0x1c50e7b
+tclinux partition size < its real size
+tclinux_slave partition size = 0x1900000, real size = 0xa678a977
+tclinux_slave partition size < its real size
+  GE Rext AnaCal Done! (5)(0x1b)
+ri_checksum_check: chksum2 new = e64c old = e633
+ri_get_ri_image: checksum error
+read Mnemonic1 error =
+ri_checksum_check: chksum2 new = e64c old = e633
+ri_get_ri_image: checksum error
+read Mnemonic2 error =
+wrong board type !
+ri_checksum_check: chksum2 new = e64c old = e633
+ri_get_ri_image: checksum error
+read OperatorID error =
+Press any key in 3 secs to enter boot command mode.
+..........
+==> boot flag = 0
+commit = 1
+next_active = 1
+active = 1
+image0_is_valid = 0
+image1_is_valid = 1
+boot_fail_num = 2
+ri_checksum_check: chksum2 new = e64c old = e633
+ri_get_ri_image: checksum error
+read OpreatorID error =
+%commit = 1
+%next_active = 1
+%active = 1
+%image0_is_valid = 0
+%image1_is_valid = 1
+%boot_fail_num = 2
+Decompress to 80002000 free_mem_ptr=814A1EE8 free_mem_ptr_end=807B0000
+Uncompressing [LZMA] ...  done.
+Initializing cgroup subsys cpuset
+Initializing cgroup subsys cpu
+Initializing cgroup subsys cpuacct
+Linux version 3.18.21 (buildmgr@AONTDH54) (gcc version 4.6.3 (Buildroot 2015.08.1) ) #7 SMP Tue Dec 27 17:20:24 CST 2022
+__l2cmem:0x80883120, _l2cmem_end:0x80883120, l2cmem_size:0 Bytes
+memsize:432MB
+EcoNet EN7528 SOC prom init
+memsize=1b000000
++++++ nokia prom ! Filename: arch/mips/econet/prom.c, Line: 700, Func: prom_init
++++++ nokia pstore only support more than 256M MEM ! Filename: arch/mips/econet/prom.c, Line: 703, Func: prom_init
+bootconsole [early0] enabled
+CPU0 revision is: 0001992f (MIPS 1004Kc)
+Determined physical RAM map:
+ memory: 1abfe000 @ 00002000 (usable)
+Wasting 64 bytes for tracking 2 unused pages
+MIPS: machine is econet,en751221
+Zone ranges:
+  Normal   [mem 0x00002000-0x1abfffff]
+Movable zone start for each node
+Early memory node ranges
+  node   0: [mem 0x00002000-0x1abfffff]
+Initmem setup node 0 [mem 0x00002000-0x1abfffff]
+Detected 3 available secondary CPU(s)
+Primary instruction cache 32kB, VIPT, 4-way, linesize 32 bytes.
+Primary data cache 32kB, 4-way, PIPT, no aliases, linesize 32 bytes
+MIPS secondary cache 256kB, 8-way, linesize 32 bytes.
+PERCPU: Embedded 9 pages/cpu @8135d000 s6144 r8192 d22528 u36864
+Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 108710
+Kernel command line:
+log_buf_len individual max cpu contribution: 4096 bytes
+log_buf_len total cpu_extra contributions: 12288 bytes
+log_buf_len min size: 16384 bytes
+log_buf_len: 32768 bytes
+early log buf free: 13896(84%)
+PID hash table entries: 2048 (order: 1, 8192 bytes)
+Dentry cache hash table entries: 65536 (order: 6, 262144 bytes)
+Inode-cache hash table entries: 32768 (order: 5, 131072 bytes)
+Writing ErrCtl register=00074f0f
+Readback ErrCtl register=00074f0f
+nmi base is 813f4200
+allocated 876528 bytes of page_cgroup
+please try 'cgroup_disable=memory' option if you don't want memory cgroups
+Memory: 417724K/438264K available (8708K kernel code, 4060K rwdata, 1920K rodata, 204K init, 609K bss, 20540K reserved)
+SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+Hierarchical RCU implementation.
+NR_IRQS:64
+
+tc3162_time_init: Init bus timeout and watchdog
+set rbus timeout as NMI then enable it
+CPU frequency 900.02 MHz
+plat_time_init: Entered, mips_timer_ack ptr is [80009890]
+ Using 200.000 MHz high precision timer.
+r4k_clockevent_init: setup_irq OK, irq is [52]
+console [ttyS0] enabled
+console [ttyS0] enabled
+bootconsole [early0] disabled
+bootconsole [early0] disabled
+Calibrating delay loop... 591.87 BogoMIPS (lpj=2959360)
+pid_max: default: 32768 minimum: 301
+Security Framework initialized
+Mount-cache hash table entries: 1024 (order: 0, 4096 bytes)
+Mountpoint-cache hash table entries: 1024 (order: 0, 4096 bytes)
+Initializing cgroup subsys memory
+Initializing cgroup subsys devices
+Initializing cgroup subsys freezer
+Initializing cgroup subsys blkio
+Initializing cgroup subsys debug
+34K sync es set to 0.
+Config7: 0x80090500
+launch: starting cpu1
+launch: cpu1 gone!
+Primary instruction cache 32kB, VIPT, 4-way, linesize 32 bytes.
+Primary data cache 32kB, 4-way, PIPT, no aliases, linesize 32 bytes
+MIPS secondary cache 256kB, 8-way, linesize 32 bytes.
+CPU1 revision is: 0001992f (MIPS 1004Kc)
+Synchronize counters for CPU 1: done.
+launch: starting cpu2
+launch: cpu2 gone!
+Primary instruction cache 32kB, VIPT, 4-way, linesize 32 bytes.
+Primary data cache 32kB, 4-way, PIPT, no aliases, linesize 32 bytes
+MIPS secondary cache 256kB, 8-way, linesize 32 bytes.
+CPU2 revision is: 0001992f (MIPS 1004Kc)
+Synchronize counters for CPU 2: done.
+launch: starting cpu3
+launch: cpu3 gone!
+Primary instruction cache 32kB, VIPT, 4-way, linesize 32 bytes.
+Primary data cache 32kB, 4-way, PIPT, no aliases, linesize 32 bytes
+MIPS secondary cache 256kB, 8-way, linesize 32 bytes.
+CPU3 revision is: 0001992f (MIPS 1004Kc)
+Synchronize counters for CPU 3: done.
+Brought up 4 CPUs
+devtmpfs: initialized
+NET: Registered protocol family 16
+PCIe 7528 PHY init
+PCIe driver version: 7528.1.20181122
+EN7528 pcie_init
+check pcie link up status:
+isRC0_LINKUP=1
+isRC1_LINKUP=1
+registering PCI controller with io_map_base unset
+Initializing Ecnt Event Netlink Socket
+Initializing Econet Event Netlink Socket nl_sk = 9a978800
+usbcore: registered new interface driver usbfs
+usbcore: registered new interface driver hub
+usbcore: registered new device driver usb
+PCI host bridge to bus 0000:00
+pci_bus 0000:00: root bus resource [mem 0x20000000-0x2fffffff]
+pci_bus 0000:00: root bus resource [io  0x1f600000-0x1f61ffff]
+pci_bus 0000:00: No busn resource found for root bus, will use [bus 00-ff]
+pci_bus 0000:00.0: bridge configuration invalid ([bus 00-00]), reconfiguring
+pci_bus 0000:00.1: bridge configuration invalid ([bus 00-00]), reconfiguring
+pci_bus 0000:00.0: BAR 8: assigned [mem 0x20000000-0x201fffff]
+pci_bus 0000:00.1: BAR 8: assigned [mem 0x20200000-0x203fffff]
+pci_bus 0000:01.0: BAR 0: assigned [mem 0x20000000-0x200fffff 64bit pref]
+pci_bus 0000:01.0: BAR 2: assigned [mem 0x20100000-0x20103fff 64bit pref]
+pci_bus 0000:01.0: BAR 4: assigned [mem 0x20104000-0x20104fff 64bit pref]
+pci_bus 0000:00.0: PCI bridge to [bus 01]
+pci_bus 0000:00.0:   bridge window [mem 0x20000000-0x201fffff]
+pci_bus 0000:02.0: BAR 0: assigned [mem 0x20200000-0x202fffff 64bit pref]
+pci_bus 0000:02.0: BAR 2: assigned [mem 0x20300000-0x20303fff 64bit pref]
+pci_bus 0000:02.0: BAR 4: assigned [mem 0x20304000-0x20304fff 64bit pref]
+pci_bus 0000:00.1: PCI bridge to [bus 02]
+pci_bus 0000:00.1:   bridge window [mem 0x20200000-0x203fffff]
+NET: Registered protocol family 8
+NET: Registered protocol family 20
+Switched to clocksource MIPS
+NET: Registered protocol family 2
+TCP established hash table entries: 4096 (order: 2, 16384 bytes)
+TCP bind hash table entries: 4096 (order: 3, 32768 bytes)
+TCP: Hash tables configured (established 4096 bind 4096)
+TCP: reno registered
+UDP hash table entries: 256 (order: 1, 8192 bytes)
+UDP-Lite hash table entries: 256 (order: 1, 8192 bytes)
+NET: Registered protocol family 1
+
+ mt7512_pcie_fixup: 0x1438 = 20000015
+ mt7512_pcie_rc0_retrain: 80 = 0145dc12 80 = 01608c12
+RC0 Link Traing Result: 10110008
+ mt7512_pcie_fixup: 0x3438 = 20200015
+ mt7512_pcie_rc1_retrain: 80 = 0145dc12 80 = 01608c12
+RC1 Link Traing Result: 10120008
+l2c_op_range: 0x9fa41000 ~ 0x9fa4105f, op: 0x1f
+l2c_lock_range for 7528 boot2: OK
+TC3162 hardware watchdog module loaded.
+futex hash table entries: 1024 (order: 4, 65536 bytes)
+squashfs: version 4.0 (2009/01/31) Phillip Lougher
+jffs2: version 2.2. (NAND) © 2001-2006 Red Hat, Inc.
+fuse init (API version 7.23)
+msgmni has been set to 815
+io scheduler noop registered (default)
+ttyS0 at I/O 0xbfbf0003 (irq = 5, base_baud = 7200) is a TC3162
+ECNT ring buffer init success
+brd: module loaded
+
+SPI Flash Init Start
+Found no SPI flash device
+IS_SPIFLASH=0x0, IS_NANDFLASH=0x1, (0xBFA10114)=0x6)
+Set SPI Clock to 40 Mhz
+spi_nand_probe: mfr_id=0x2c, dev_id=0x34
+Using Flash ECC.
+Detected SPI NAND Flash : _SPI_NAND_DEVICE_ID_MT29F4G01AD, Flash Size=0x20000000
+spi nand flash
+tc3162: flash device 0x01000000 at 0x1c000000
+EN7512 mtd init: spi nand probe enter
+[spi_nand_setup] : Enter
+nand: device found, Manufacturer ID: 0x2c, Chip ID: 0x34
+nand: Micron _SPI_NAND_DEVICE_ID_MT29F4G01AD
+nand: 512MiB, SLC, page size: 4096, OOB size: 128
+nand_scan_ident ok
+[spi_nand_setup]: chip size =  0x20000000, erase_shift=0x12
+bmt pool size: 163
+BMT & BBT Init Success
+current active = 1 MTK_FLASH_LAYOUT_VERSION=31
+mtd_info size = 0x00001c000000
+Creating 13 MTD partitions on "EN7512-SPI_NAND":
+0x000000000000-0x000000040000 : "bootloader"
+0x000000040000-0x000000080000 : "romfile"
+0x000000080000-0x000002a00000 : "image0"
+0x000002a00000-0x000005380000 : "linux"
+0x000002e1b9c0-0x000005380000 : "rootfs"
+mtd: partition "rootfs" doesn't start on an erase block boundary -- force read-only
+mtd: device 4 (rootfs) set to be root filesystem
+0x000005380000-0x000005b80000 : "config"
+0x000005b80000-0x000006780000 : "log"
+0x000006780000-0x000006d80000 : "extfs"
+0x000006d80000-0x000006dc0000 : "bosa"
+0x000006dc0000-0x000006e00000 : "flag"
+0x000006e00000-0x000006e40000 : "flagback"
+0x000006e40000-0x000006e80000 : "ri"
+0x000006e80000-0x000006ec0000 : "riback"
+0x000006ec0000-0x00001c000000 : "data"
+PPP generic driver version 2.4.2
+PPP BSD Compression module registered
+PPP Deflate Compression module registered
+NET: Registered protocol family 24
+register rtpci
+PCI: Enabling device 0000:00:00.0 (0000 -> 0002)
+PCI: Enabling device 0000:01:00.0 (0000 -> 0002)
+<--mt7916_hif_init()
+Rx[0] Ring: total 24576 bytes allocated
+Rx[1] Ring: total 16384 bytes allocated
+<-- pci_alloc_tx_rx_ring_mem, Status=0
+PCI: Enabling device 0000:00:01.0 (0000 -> 0002)
+PCI: Enabling device 0000:02:00.0 (0000 -> 0002)
+
+
+=== pAd = c0301000, size = 14615488 ===
+
+<-- RTMPAllocAdapterBlock, Status=0
+PCI CSRBaseAddress =0xc0200000, csr_addr=0xc0200000!
+RTMPInitPCIeDevice():device_id=0x7915
+mt7915_init()-->
+Use the default iPAiLNA bin image!
+<--mt7915_init()
+wdev_init(caller:RTMP_COM_IoctlHandle+0x1168/0x1818), wdev(0)
+Rx[0] Ring: total 24576 bytes allocated
+Rx[1] Ring: total 49152 bytes allocated
+Rx[2] Ring: total 8192 bytes allocated
+Rx[3] Ring: total 16384 bytes allocated
+Rx[4] Ring: total 8192 bytes allocated
+<-- pci_alloc_tx_rx_ring_mem, Status=0
+USB driver version: 7528.2.20181130
+7528 USB PHY config, enable port0 port1
+port 0 u2_slew_rate_cal_7528
+FM_OUT value = 138(0x0000008A)
+SR calibration value = 4
+port 1 u2_slew_rate_cal_7528
+FM_OUT value = 137(0x00000089)
+SR calibration value = 4
+xhci-hcd xhci-hcd.0: xHCI Host Controller
+xhci-hcd xhci-hcd.0: new USB bus registered, assigned bus number 1
+xhci-hcd xhci-hcd.0: irq 10, io mem 0x1fb90000
+hub 1-0:1.0: USB hub found
+hub 1-0:1.0: 2 ports detected
+xhci-hcd xhci-hcd.0: xHCI Host Controller
+xhci-hcd xhci-hcd.0: new USB bus registered, assigned bus number 2
+hub 2-0:1.0: USB hub found
+hub 2-0:1.0: 1 port detected
+usbcore: registered new interface driver cdc_acm
+cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+usbcore: registered new interface driver usbserial
+usbcore: registered new interface driver usbserial_generic
+usbserial: USB Serial support registered for generic
+usbcore: registered new interface driver cypress_m8
+usbserial: USB Serial support registered for DeLorme Earthmate USB
+usbserial: USB Serial support registered for HID->COM RS232 Adapter
+usbserial: USB Serial support registered for Nokia CA-42 V2 Adapter
+usbcore: registered new interface driver ftdi_sio
+usbserial: USB Serial support registered for FTDI USB Serial Device
+hidraw: raw HID events driver (C) Jiri Kosina
+usbcore: registered new interface driver usbhid
+usbhid: USB HID core driver
+Netfilter messages via NETLINK v0.30.
+nf_conntrack version 0.5.0 (6526 buckets, 26104 max)
+nf_tables: (c) 2007-2009 Patrick McHardy <kaber@trash.net>
+nf_tables_compat: (c) 2012 Pablo Neira Ayuso <pablo@netfilter.org>
+TCP: cubic registered
+Initializing XFRM netlink socket
+NET: Registered protocol family 10
+ip6_tables: (C) 2000-2006 Netfilter Core Team
+sit: IPv6 over IPv4 tunneling driver
+NET: Registered protocol family 17
+NET: Registered protocol family 15
+bridge: automatic filtering via arp/ip/ip6tables has been deprecated. Update your scripts to load br_netfilter if you need this.
+Bridge firewalling registered
+l2tp_core: L2TP core driver, V2.0
+l2tp_ppp: PPPoL2TP kernel driver, V2.0
+l2tp_ip: L2TP IP encapsulation support (L2TPv3)
+l2tp_netlink: L2TP netlink interface
+l2tp_eth: L2TP ethernet pseudowire support (L2TPv3)
+l2tp_ip6: L2TP IP encapsulation support for IPv6 (L2TPv3)
+8021q: 802.1Q VLAN Support v1.8
+tc3162ser_startup
+VFS: Mounted root (squashfs filesystem) readonly on device 31:4.
+devtmpfs: mounted
+Freeing unused kernel memory: 204K (80e7d000 - 80eb0000)
+00040000 253952
+random: nonblocking pool is initialized
+UBI: attaching mtd6 to ubi1
+UBI: scanning is finished
+UBI: attached mtd6 (name "log", size 12 MiB) to ubi1
+UBI: PEB size: 262144 bytes (256 KiB), LEB size: 253952 bytes
+UBI: min./max. I/O unit sizes: 4096/4096, sub-page size 4096
+UBI: VID header offset: 4096 (aligned 4096), data offset: 8192
+UBI: good PEBs: 48, bad PEBs: 0, corrupted PEBs: 0
+UBI: user volume: 1, internal volumes: 1, max. volumes count: 128
+UBI: max/mean erase counter: 3852/3252, WL threshold: 4096, image sequence number: 1566610307
+UBI: available PEBs: 2, total reserved PEBs: 46, PEBs reserved for bad PEB handling: 0
+UBI: background thread "ubi_bgt1d" started, PID 625
+UBI device number 1, total 48 LEBs (12189696 bytes, 11.6 MiB), available 2 LEBs (507904 bytes, 496.0 KiB), LEB size 253952 bytes (248.0 KiB)
+UBIFS: background thread "ubifs_bgt1_0" started, PID 628
+UBIFS: recovery needed
+UBIFS: recovery completed
+UBIFS: mounted UBI device 1, volume 0, name "logs"
+UBIFS: LEB size: 253952 bytes (248 KiB), min./max. I/O unit sizes: 4096 bytes/4096 bytes
+UBIFS: FS size: 8126464 bytes (7 MiB, 32 LEBs), journal size 2031617 bytes (1 MiB, 6 LEBs)
+UBIFS: reserved for root: 383832 bytes (374 KiB)
+UBIFS: media format: w4/r0 (latest is w4/r0), UUID 22680EB7-86BF-49AF-B47F-496D0F957FFA, small LPT model
+UBIFS: c->vi.name = logs mount ok
+UBI: attaching mtd5 to ubi0
+UBI: scanning is finished
+UBI: attached mtd5 (name "config", size 8 MiB) to ubi0
+UBI: PEB size: 262144 bytes (256 KiB), LEB size: 253952 bytes
+UBI: min./max. I/O unit sizes: 4096/4096, sub-page size 4096
+UBI: VID header offset: 4096 (aligned 4096), data offset: 8192
+UBI: good PEBs: 32, bad PEBs: 0, corrupted PEBs: 0
+UBI: user volume: 1, internal volumes: 1, max. volumes count: 128
+UBI: max/mean erase counter: 741/534, WL threshold: 4096, image sequence number: 274312937
+UBI: available PEBs: 1, total reserved PEBs: 31, PEBs reserved for bad PEB handling: 0
+UBI: background thread "ubi_bgt0d" started, PID 640
+UBI device number 0, total 32 LEBs (8126464 bytes, 7.8 MiB), available 1 LEBs (253952 bytes, 248.0 KiB), LEB size 253952 bytes (248.0 KiB)
+UBIFS: background thread "ubifs_bgt0_0" started, PID 643
+UBIFS: recovery needed
+UBIFS: recovery completed
+UBIFS: mounted UBI device 0, volume 0, name "configs"
+UBIFS: LEB size: 253952 bytes (248 KiB), min./max. I/O unit sizes: 4096 bytes/4096 bytes
+UBIFS: FS size: 4317184 bytes (4 MiB, 17 LEBs), journal size 2031617 bytes (1 MiB, 6 LEBs)
+UBIFS: reserved for root: 203911 bytes (199 KiB)
+UBIFS: media format: w4/r0 (latest is w4/r0), UUID 8DEF5726-5A54-49AE-A266-F011CF2A2918, small LPT model
+UBIFS: c->vi.name = configs mount ok
+configs_available_space : 1836KB, configs_reserve_space : 1024KB
+UBI: attaching mtd13 to ubi2
+UBI: scanning is finished
+UBI: attached mtd13 (name "data", size 337 MiB) to ubi2
+UBI: PEB size: 262144 bytes (256 KiB), LEB size: 253952 bytes
+UBI: min./max. I/O unit sizes: 4096/4096, sub-page size 4096
+UBI: VID header offset: 4096 (aligned 4096), data offset: 8192
+UBI: good PEBs: 1349, bad PEBs: 0, corrupted PEBs: 0
+UBI: user volume: 1, internal volumes: 1, max. volumes count: 128
+UBI: max/mean erase counter: 2/0, WL threshold: 4096, image sequence number: 323472855
+UBI: available PEBs: 0, total reserved PEBs: 1349, PEBs reserved for bad PEB handling: 0
+UBI: background thread "ubi_bgt2d" started, PID 657
+UBI device number 2, total 1349 LEBs (342581248 bytes, 326.7 MiB), available 0 LEBs (0 bytes), LEB size 253952 bytes (248.0 KiB)
+UBIFS: background thread "ubifs_bgt2_0" started, PID 660
+UBIFS: recovery needed
+UBIFS: recovery completed
+UBIFS: mounted UBI device 2, volume 0, name "datas"
+UBIFS: LEB size: 253952 bytes (248 KiB), min./max. I/O unit sizes: 4096 bytes/4096 bytes
+UBIFS: FS size: 338518016 bytes (322 MiB, 1333 LEBs), journal size 17014784 bytes (16 MiB, 67 LEBs)
+UBIFS: reserved for root: 4952683 bytes (4836 KiB)
+UBIFS: media format: w4/r0 (latest is w4/r0), UUID 375575B2-C9E5-4ABE-BD86-049C599E497A, small LPT model
+UBIFS: c->vi.name = datas mount ok
+logs mount and rw check success
+configs_key_data_bak in logs !!
+committed:0
+actived:1
+run first_boot.sh
+/usr/exe/ckuser.sh: let: line 9: syntax error: COMMIT=4c41
+check_partition_space_warning_by_name : configs available space 1836KB less than 2048KB
+MTK Platform Partition Space Warning: configs partition available space warning
+sh: -ne: argument expected
+sh: can't open '/usr/exe/ckpswd.sh'
+MSG: No /configs/etc/config/ustatus
+MSG: No /configs/etc/config/obuspa/usp.db
+ln: /etc/configs/obuspa/usp.db: No such file or directory
+Watchdog cannot be stopped once started.
+TC3162 hardware watchdog initialized
+cpu 2
+cpu 3
+cpu 1
+cpu 0
+Image0 version: 3FE49226IJKI11
+Image1 version: 3FE49226IJJL04
++ [ 2 = 1 ]
++ [ 2 = 2 ]
++ get_old_image_version 0
++ [ 0 == 0 ]
++ cat /configs/image_version
++ grep image0
++ ret=image0_version=3FE49226IJKI11
++ echo image0_version=3FE49226IJKI11
++ old_image0_version=image0_version=3FE49226IJKI11
++ get_old_image_version 1
++ [ 1 == 0 ]
++ [ 1 == 1 ]
++ cat /configs/image_version
++ grep image1
++ ret=image1_version=3FE49226IJJL04
++ echo image1_version=3FE49226IJJL04
++ old_image1_version=image1_version=3FE49226IJJL04
++ [ old_image0_version != 3FE49226IJKI11 -a old_image1_version != 3FE49226IJJL04 ]
++ rm /configs/image_version
++ echo image0_version=3FE49226IJKI11
++ echo image1_version=3FE49226IJJL04
++ sync
+[Image_check_version] Done
+Loading NAND driver ...
+install nand_drv driver!
+Loading EXTFS driver ...
+[extfs.drv]init: name=extfs size=0x600000 backups.offset=0x300000 erasesize=0x40000 writesize=0x1000
+[extfs.drv]module init.
+Loading RI driver...
+scfg module install ok.
+[hcfg] try to load /usr/cfg/hcfg/3FE49239AAAA.cfg
+Loading EXTFS allocate handler...
+extfstool add SECURITY success.
+extfstool add WIFI_2GCAL success.
+extfstool add WIFI_5GCAL success.
+GPIO ledconf special handler
+Loading SDK modules...
+===========tune parmeter===========
+/usr/exe/sdk_moudles.sh: /etc/sysctl.conf: line 11: can't create /proc/tc3162/ipv4_ipv6_learn_layer3: nonexistent directory
+insmod eth driver
+netif_napi_add() called with weight 256 on device lan_int2_if
+ENET Number is 4
+qdmamgr_lan set ratelimit
+Exec. Successful
+Exec. Successful
+Exec. Successful
+insmod pon driver
+Ethernet port eth0 from Up to Down
+phy_status 0, 0, 0, 0, 0
+Ethernet port eth1 from Up to Down
+phy_status 0, 0, 0, 0, 0
+Ethernet port eth2 from Up to Down
+phy_status 0, 0, 0, 0, 0
+Ethernet port eth3 from Up to Down
+phy_status 0, 0, 0, 0, 0
+chmod: /lib/modules/3.18.21/gre.ko: Read-only file system
+chmod: /lib/modules/3.18.21/ip_gre.ko: Read-only file system
+chmod: /lib/modules/3.18.21/ipip.ko: Read-only file system
+insmod koffload driver
+insmod /lib/modules/soft_rate_limit.ko
+qdmamgr_wan set ratelimit
+Exec. Successful
+Exec. Successful
+Exec. Successful
+sys memwl bfb5563c ffffffff
+insmod hw_nat.ko
+done
+====bind irq to cpu=====
+sh: XXXA: unknown operand
+*reg=000030f0 value:0000ff00
+*reg=000031f0 value:0000ff00
+*reg=000032f0 value:0000ff00
+*reg=000033f0 value:0000ff00
+*reg=000034f0 value:0000ff00
+*reg=000036f0 value:0000ff00
+Loading NetlinkMsg driver...
+Loading WIFI driver...
+
+ WIFI_2GCAL file is same as extfs no need load
+mkdir: can't create directory '/configs/bin_ac': File exists
+
+ WIFI_5GCAL file is same as extfs no need load
+Loading GPIOMGR driver...
+board_type: G2426GA
+Loading Dying Gasp driver...
+Loading GPIOLED driver...
+Loading BTN driver...
+button_task_init: btn_get_cfgtbl success
+btn_poll_task_init: kthread_run btn_poll_task success
+btn_event_task_init: success
+Loading UPS driver...
+No UPS port on board
+Loading BOSA driver...
+UX3320
+***load ux3320  bosa***
+DEBUG INFO REG_STA_CTRL1:0x80
+
+Loading USB driver...
+there is 1 usb port on board
+There is 1 USB port no board, insmod USB drivers
+Ethernet port eth0 from Down to Up
+phy_status 2, 0, 0, 0, 0
+Loading VLANCTL driver...
+Loading PHYADPT driver...
+Loading FWDRV driver...
+Loading IGMP driver...
+igmpdrv k_igmp_drv_init
+igmpmap IgmpMapFilterConfig IPTV Filter mode changed from 1 to 5 , intf 0
+Loading DHCP driver
+Loading VOIP driver...
+There is 2 POTS, voice supported
+insmod mtk seperated slic solution
+init mod-ksocket
+init mod-acodec
+init mod-foip3
+pid 1397's current affinity mask: 1
+pid 1397's new affinity mask: 8
+pid 1388's current affinity mask: 1
+pid 1388's new affinity mask: 8
+taskset: invalid number '0x8'
+taskset: invalid number '0x8'
+taskset: invalid number '0x8'
+insmod lantiq driver
+[Write]pin_no 254  write value is 1
+[Write]pin_no 254  write value is 0
+[Write]pin_no 254  write value is 1
+Loading KLPD driver...
+Loading KCLOGS driver...
+load the kmsg collect module 3FE49226IJJL04
+memsize more than 256M we will add the pstore function
+startup reboot check ...
+pci_bus 0000:01: busn_res: [bus 01-ff] end is updated to 01
+pci 0000:02:00.0: [14c3:7915] type 00 class 0x000280
+pci 0000:02:00.0: reg 0x10: [mem 0x00000000-0x000fffff 64bit pref]
+pci 0000:02:00.0: reg 0x18: [mem 0x00000000-0x00003fff 64bit pref]
+pci 0000:02:00.0: reg 0x20: [mem 0x00000000-0x00000fff 64bit pref]
+pci 0000:02:00.0: supports D1 D2
+pci 0000:02:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+pci_bus 0000:02: busn_res: [bus 02-ff] end is updated to 02
+pci_bus 0000:00: busn_res: [bus 00-ff] end is updated to 02
+pci 0000:00:00.0: BAR 8: assigned [mem 0x20000000-0x201fffff]
+pci 0000:00:01.0: BAR 8: assigned [mem 0x20200000-0x203fffff]
+pci 0000:01:00.0: BAR 0: assigned [mem 0x20000000-0x200fffff 64bit pref]
+pci 0000:01:00.0: BAR 2: assigned [mem 0x20100000-0x20103fff 64bit pref]
+pci 0000:01:00.0: BAR 4: assigned [mem 0x20104000-0x20104fff 64bit pref]
+pci 0000:00:00.0: PCI bridge to [bus 01]
+pci 0000:00:00.0:   bridge window [mem 0x20000000-0x201fffff]
+pci 0000:02:00.0: BAR 0: assigned [mem 0x20200000-0x202fffff 64bit pref]
+pci 0000:02:00.0: BAR 2: assigned [mem 0x20300000-0x20303fff 64bit pref]
+pci 0000:02:00.0: BAR 4: assigned [mem 0x20304000-0x20304fff 64bit pref]
+pci 0000:00:01.0: PCI bridge to [bus 02]
+pci 0000:00:01.0:   bridge window [mem 0x20200000-0x203fffff]
+NET: Registered protocol family 8
+NET: Registered protocol family 20
+Switched to clocksource MIPS
+NET: Registered protocol family 2
+TCP established hash table entries: 4096 (order: 2, 16384 bytes)
+TCP bind hash table entries: 4096 (order: 3, 32768 bytes)
+TCP: Hash tables configured (established 4096 bind 4096)
+TCP: reno registered
+UDP hash table entries: 256 (order: 1, 8192 bytes)
+UDP-Lite hash table entries: 256 (order: 1, 8192 bytes)
+NET: Registered protocol family 1
+
+ mt7512_pcie_fixup: 0x1438 = 20000015
+ mt7512_pcie_rc0_retrain: 80 = 0145dc12 80 = 01608c12
+RC0 Link Traing Result: 10110008
+ mt7512_pcie_fixup: 0x3438 = 20200015
+ mt7512_pcie_rc1_retrain: 80 = 0145dc12 80 = 01608c12
+RC1 Link Traing Result: 10120008
+PCI: CLS 0 bytes, default 32
+l2c_op_range: 0x9fa41000 ~ 0x9fa4105f, op: 0x1f
+l2c_lock_range for 7528 boot2: OK
+TC3162 hardware watchdog module loaded.
+futex hash table entries: 1024 (order: 4, 65536 bytes)
+squashfs: version 4.0 (2009/01/31) Phillip Lougher
+jffs2: version 2.2. (NAND) © 2001-2006 Red Hat, Inc.
+fuse init (API version 7.23)
+msgmni has been set to 815
+io scheduler noop registered (default)
+ttyS0 at I/O 0xbfbf0003 (irq = 5, base_baud = 7200) is a TC3162
+brd: module loaded
+
+SPI Flash Init Start
+Found no SPI flash device
+IS_SPIFLASH=0x0, IS_NANDFLASH=0x1, (0xBFA10114)=0x6)
+Set SPI Clock to 40 Mhz
+spi_nand_probe: mfr_id=0x2c, dev_id=0x34
+Using Flash ECC.
+Detected SPI NANDEthernet port eth0 from Up to Down
+phy_status 0, 0, 0, 0, 0
+ Flash : _SPI_NAND_DEVICE_ID_MT29F4G01AD, Flash Size=0x20000000
+spi nand flash
+tc3162: flash device 0x01000000 at 0x1c000000
+EN7512 mtd init: spi nand probe enter
+[spi_nand_setup] : Enter
+nand: device found, Manufacturer ID: 0x2c, Chip ID: 0x34
+nand: Micron _SPI_NAND_DEVICE_ID_MT29F4G01AD
+nand: 512MiB, SLC, page size: 4096, OOB size: 128
+nand_scan_ident ok
+[spi_nand_setup]: chip size =  0x20000000, erase_shift=0x12
+bmt pool size: 163
+BMT & BBT Init Success
+current active = 1 MTK_FLASH_LAYOUT_VERSION=31
+mtd_info size = 0x00001c000000
+Creating 13 MTD partitions on "EN7512-SPI_NAND":
+0x000000000000-0x000000040000 : "bootloader"
+0x000000040000-0x000000080000 : "romfile"
+0x000000080000-0x000002a00000 : "image0"
+0x000002a00000-0x000005380000 : "linux"
+0x000002e1b9c0-0x000005380000 : "rootfs"
+mtd: partition "rootfs" doesn't start on an erase block boundary -- force read-only
+mtd: device 4 (rootfs) set to be root filesystem
+0x000005380000-0x000005b80000 : "config"
+0x000005b80000-0x000006780000 : "log"
+0x000006780000-0x000006d80000 : "extfs"
+0x000006d80000-0x000006dc0000 : "bosa"
+0x000006dc0000-0x000006e00000 : "flag"
+0x000006e00000-0x000006e40000 : "flagback"
+0x000006e40000-0x000006e80000 : "ri"
+0x000006e80000-0x000006ec0000 : "riback"
+0x000006ec0000-0x00001c000000 : "data"
+PPP generic driver version 2.4.2
+PPP BSD Compression module registered
+PPP Deflate Compression module registered
+NET: Registered protocol family 24
+register rtpci
+PCI: Enabling device 0000:00:00.0 (0000 -> 0002)
+PCI: Enabling device 0000:01:00.0 (0000 -> 0002)
+mt7916_hif_init()
+Rx[0] Ring: total 24576 bytes allocated
+Rx[1] Ring: total 16384 bytes allocated
+ pci_alloc_tx_rx_ring_mem, Status=0
+PCI: Enabling device 0000:00:01.0 (0000 -> 0002)
+PCI: Enabling device 0000:02:00.0 (0000 -> 0002)
+
+
+=== pAd = c0301000, size = 14615488 ===
+
+ RTMPAllocAdapterBlock, Status=0
+PCI CSRBaseAddress =0xc0200000, csr_addr=0xc0200000!
+RTMPInitPCIeDevice():device_id=0x7915
+mt7915_init()-->
+Use the default iPAiLNA bin image!
+mt7915_init()
+wdev_init(caller:RTMP_COM_IoctlHandle+0x1168/0x1818), wdev(0)
+Rx[0] Ring: total 24576 bytes allocated
+Rx[1] Ring: total 49152 bytes allocated
+Rx[2] Ring: total 8192 bytes allocated
+Rx[3] Ring: total 16384 bytes allocated
+Rx[4] Ring: total 8192 bytes allocated
+ pci_alloc_tx_rx_ring_mem, Status=0
+USB driver version: 7528.2.20181130
+7528 USB PHY config, enable port0 port1
+port 0 u2_slew_rate_cal_7528
+FM_OUT value = 138(0x0000008A)
+SR calibration value = 4
+port 1 u2_slew_rate_cal_7528
+FM_OUT value = 137(0x00000089)
+SR calibration value = 4
+xhci-hcd xhci-hcd.0: xHCI Host Controller
+xhci-hcd xhci-hcd.0: new USB bus registered, assigned bus number 1
+xhci-hcd xhci-hcd.0: irq 10, io mem 0x1fb90000
+hub 1-0:1.0: USB hub found
+hub 1-0:1.0: 2 ports detected
+xhci-hcd xhci-hcd.0: xHCI Host Controller
+xhci-hcd xhci-hcd.0: new USB bus registered, assigned bus number 2
+hub 2-0:1.0: USB hub found
+hub 2-0:1.0: 1 port detected
+usbcore: registered new interface driver cdc_acm
+cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+usbcore: registered new interface driver usbserial
+usbcore: registered new interface driver usbserial_generic
+usbserial: USB Serial support registered for generic
+usbcore: registered new interface driver cypress_m8
+usbserial: USB Serial support registered for DeLorme Earthmate USB
+usbserial: USB Serial support registered for HID->COM RS232 Adapter
+usbserial: USB Serial support registered for Nokia CA-42 V2 Adapter
+usbcore: registered new interface driver ftdi_sio
+usbserial: USB Serial support registered for FTDI USB Serial Device
+hidraw: raw HID events driver (C) Jiri Kosina
+usbcore: registered new interface driver usbhid
+usbhid: USB HID core driver
+Netfilter messages via NETLINK v0.30.
+nf_conntrack version 0.5.0 (6526 buckets, 26104 max)
+nf_tables: (c) 2007-2009 Patrick McHardy <kaber@trash.net>
+nf_tables_compat: (c) 2012 Pablo Neira Ayuso <pablo@netfilter.org>
+TCP: cubic registered
+Initializing XFRM netlink socket
+NET: Registered protocol family 10
+ip6_tables: (C) 2000-2006 Netfilter Core Team
+sit: IPv6 over IPv4 tunneling driver
+NET: Registered protocol family 17
+NET: Registered protocol family 15
+bridge: automatic filtering via arp/ip/ip6tables has been deprecated. Update your scripts to load br_netfilter if you need this.
+Bridge firewalling registered
+l2tp_core: L2TP core driver, V2.0
+l2tp_ppp: PPPoL2TP kernel driver, V2.0
+l2tp_ip: L2TP IP encapsulation support (L2TPv3)
+l2tp_netlink: L2TP netlink interface
+l2tp_eth: L2TP ethernet pseudowire support (L2TPv3)
+l2tp_ip6: L2TP IP encapsulation support for IPv6 (L2TPv3)
+8021q: 802.1Q VLAN Support v1.8
+tc3162ser_startup
+VFS: Mounted root (squashfs filesystem) readonly on device 31:4.
+devtmpfs: mounted
+Freeing unused kernel memory: 204K (80e7d000 - 80eb0000)
+random: nonblocking pool is initialized
+UBI: attaching mtd6 to ubi1
+UBI: scanning is finished
+UBI: attached mtd6 (name "log", size 12 MiB) to ubi1
+UBI: PEB size: 262144 bytes (256 KiB), LEB size: 253952 bytes
+UBI: min./max. I/O unit sizes: 4096/4096, sub-page size 4096
+UBI: VID header offset: 4096 (aligned 4096), data offset: 8192
+UBI: good PEBs: 48, bad PEBs: 0, corrupted PEBs: 0
+UBI: user volume: 1, internal volumes: 1, max. volumes count: 128
+UBI: max/mean erase counter: 3852/3252, WL threshold: 4096, image sequence number: 1566610307
+UBI: available PEBs: 2, total reserved PEBs: 46, PEBs reserved for bad PEB handling: 0
+UBI: background thread "ubi_bgt1d" started, PID 625
+UBIFS: background thread "ubifs_bgt1_0" started, PID 628
+UBIFS: recovery needed
+UBIFS: recovery completed
+UBIFS: mounted UBI device 1, volume 0, name "logs"
+UBIFS: LEB size: 253952 bytes (248 KiB), min./max. I/O unit sizes: 4096 bytes/4096 bytes
+UBIFS: FS size: 8126464 bytes (7 MiB, 32 LEBs), journal size 2031617 bytes (1 MiB, 6 LEBs)
+UBIFS: reserved for root: 383832 bytes (374 KiB)
+UBIFS: media format: w4/r0 (latest is w4/r0), UUID 22680EB7-86BF-49AF-B47F-496D0F957FFA, small LPT model
+UBIFS: c->vi.name = logs mount ok
+UBI: attaching mtd5 to ubi0
+UBI: scanning is finished
+UBI: attached mtd5 (name "config", size 8 MiB) to ubi0
+UBI: PEB size: 262144 bytes (256 KiB), LEB size: 253952 bytes
+UBI: min./max. I/O unit sizes: 4096/4096, sub-page size 4096
+UBI: VID header offset: 4096 (aligned 4096), data offset: 8192
+UBI: good PEBs: 32, bad PEBs: 0, corrupted PEBs: 0
+UBI: user volume: 1, internal volumes: 1, max. volumes count: 128
+UBI: max/mean erase counter: 741/534, WL threshold: 4096, image sequence number: 274312937
+UBI: available PEBs: 1, total reserved PEBs: 31, PEBs reserved for bad PEB handling: 0
+UBI: background thread "ubi_bgt0d" started, PID 640
+UBIFS: background thread "ubifs_bgt0_0" started, PID 643
+UBIFS: recovery needed
+UBIFS: recovery completed
+UBIFS: mounted UBI device 0, volume 0, name "configs"
+UBIFS: LEB size: 253952 bytes (248 KiB), min./max. I/O unit sizes: 4096 bytes/4096 bytes
+UBIFS: FS size: 4317184 bytes (4 MiB, 17 LEBs), journal size 2031617 bytes (1 MiB, 6 LEBs)
+UBIFS: reserved for root: 203911 bytes (199 KiB)
+UBIFS: media format: w4/r0 (latest is w4/r0), UUID 8DEF5726-5A54-49AE-A266-F011CF2A2918, small LPT model
+UBIFS: c->vi.name = configs mount ok
+UBI: attaching mtd13 to ubi2
+UBI: scanning is finished
+UBI: attached mtd13 (name "data", size 337 MiB) to ubi2
+UBI: PEB size: 262144 bytes (256 KiB), LEB size: 253952 bytes
+UBI: min./max. I/O unit sizes: 4096/4096, sub-page size 4096
+UBI: VID header offset: 4096 (aligned 4096), data offset: 8192
+UBI: good PEBs: 1349, bad PEBs: 0, corrupted PEBs: 0
+UBI: user volume: 1, internal volumes: 1, max. volumes count: 128
+UBI: max/mean erase counter: 2/0, WL threshold: 4096, image sequence number: 323472855
+UBI: available PEBs: 0, total reserved PEBs: 1349, PEBs reserved for bad PEB handling: 0
+UBI: background thread "ubi_bgt2d" started, PID 657
+UBIFS: background thread "ubifs_bgt2_0" started, PID 660
+UBIFS: recovery needed
+UBIFS: recovery completed
+UBIFS: mounted UBI device 2, volume 0, name "datas"
+UBIFS: LEB size: 253952 bytes (248 KiB), min./max. I/O unit sizes: 4096 bytes/4096 bytes
+UBIFS: FS size: 338518016 bytes (322 MiB, 1333 LEBs), journal size 17014784 bytes (16 MiB, 67 LEBs)
+UBIFS: reserved for root: 4952683 bytes (4836 KiB)
+UBIFS: media format: w4/r0 (latest is w4/r0), UUID 375575B2-C9E5-4ABE-BD86-049C599E497A, small LPT model
+UBIFS: c->vi.name = datas mount ok
+Watchdog cannot be stopped once started.
+TC3162 hardware watchdog initialized
+install nand_drv driver!
+[extfs.drv]init: name=extfs size=0x600000 backups.offset=0x300000 erasesize=0x40000 writesize=0x1000
+[extfs.drv]module init.
+scfg module install ok.
+[hcfg] try to load /usr/cfg/hcfg/3FE49239AAAA.cfg
+sdk_moudles.sh (1114): drop_caches: 3
+module_sel: module license 'unspecified' taints kernel.
+Disabling lock debugging due to kernel taint
+TC3162 LED Manager 0.1 init
+
+tcledctrl version: tcledctrl V1.1.0.0 (Dec 27 2022-17:21:15).
+find led.conf error
+led path:/userfs/led.conf
+tccicmd V1.1.0.0 (Dec 27 2022-17:21:19)
+
+SIFMaster 0.1 init
+===== Interface 0 is ON =====
+
+Register sifm cmd
+ECNT_HOOK_ERROR occur. ECNT_API_XPON_MODE_GET:215
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:2
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:2
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+cpu:1, nbq:1
+Enable Force to CPU, Hit Lut0ID 0 -> RxRing :2  Success.
+Enable Force to CPU, Hit Lut0ID 1 -> RxRing :2  Success.
+Enable Force to CPU, Hit Lut0ID 2 -> RxRing :2  Success.
+Enable Force to CPU, Hit Lut0ID 3 -> RxRing :2  Success.
+macType = 0
+tso_proc_init.
+netif_napi_add() called with weight 256 on device lan_int2_if
+ether.c:v1.00-NAPI 29.Mar.2015
+eth: FE MAC Ethernet address: [MAC_REDACTED]
+Creating Thread
+Thread Created successfully
+nas10: FE MAC Ethernet address: [MAC_REDACTED]
+Use Internal switch ,type 10
+ENET Number is 4
+tcPhyVerLookUp 2476 9491
+ 7528 Ge,
+ [tcPhyInit] in  [tcPhyInit] out , r31 = (9, 0x0)
+ 7528 GbE eco_rev (0x1) &0xff(0x1)
+ GE Rxet cal (1)(1)(1)(0x1f)
+ GE Rxet cal (2)(1)(1)(0x1e)
+ GE Rxet cal (3)(1)(1)(0x1d)
+ GE Rxet cal (4)(1)(1)(0x1c)
+  GE Rext AnaCal Done! (5)(0x1b)
+  GE Rext AnaCal Done! (5)(0x1b)
+  GE R45 zcal_idx (28) (0x1c)
+  GE R45 AnaCal Done! (4) (0x41)(0xc1)
+  GE R45 zcal_idx (28) (0x1c)
+  GE R45 AnaCal Done! (4) (0x41)(0xc1)
+  GE R45 zcal_idx (28) (0x1c)
+  GE R45 AnaCal Done! (4) (0x41)(0xc1)
+  GE R45 zcal_idx (27) (0x1b)
+  GE R45 AnaCal Done! (5) (0x42)(0xc2)
+ GE Tx offset AnaCal Done! (3)(0x3)
+ GE Tx offset AnaCal Done! (4)(0x4)
+ GE Tx offset AnaCal Done! (1)(0x1)
+ GE Tx offset AnaCal Done! (2)(0x2)
+ GE Tx amp AnaCal Done! (4) (0x1c)
+ GE Tx amp AnaCal Done! (7) (0x19)
+ GE Tx amp AnaCal Done! (4) (0x24)
+ GE Tx amp AnaCal Done! (4) (0x24)
+tcPhyVerLookUp 2476 9491
+ 7528 Ge,
+ [tcPhyInit] in  [tcPhyInit] out , r31 = (10, 0x0)
+ 7528 GbE eco_rev (0x1) &0xff(0x1)
+  GE R45 zcal_idx (28) (0x1c)
+  GE R45 AnaCal Done! (4) (0x41)(0xc1)
+  GE R45 zcal_idx (27) (0x1b)
+  GE R45 AnaCal Done! (5) (0x42)(0xc2)
+  GE R45 zcal_idx (28) (0x1c)
+  GE R45 AnaCal Done! (4) (0x41)(0xc1)
+  GE R45 zcal_idx (27) (0x1b)
+  GE R45 AnaCal Done! (5) (0x42)(0xc2)
+ GE Tx offset AnaCal Done! (8)(0x8)
+ GE Tx offset AnaCal Done! (3)(0x3)
+ GE Tx offset AnaCal Done! (4)(0x4)
+ GE Tx offset AnaCal Done! (1)(0x1)
+ GE Tx amp AnaCal Done! (7) (0x27)
+ GE Tx amp AnaCal Done! (4) (0x24)
+ GE Tx amp AnaCal Done! (5) (0x25)
+ GE Tx amp AnaCal Done! (1) (0x21)
+tcPhyVerLookUp 2476 9491
+ 7528 Ge,
+ [tcPhyInit] in  [tcPhyInit] out , r31 = (11, 0x0)
+ 7528 GbE eco_rev (0x1) &0xff(0x1)
+  GE R45 zcal_idx (28) (0x1c)
+  GE R45 AnaCal Done! (4) (0x41)(0xc1)
+  GE R45 zcal_idx (28) (0x1c)
+  GE R45 AnaCal Done! (4) (0x41)(0xc1)
+  GE R45 zcal_idx (27) (0x1b)
+  GE R45 AnaCal Done! (5) (0x42)(0xc2)
+  GE R45 zcal_idx (28) (0x1c)
+  GE R45 AnaCal Done! (4) (0x41)(0xc1)
+ GE Tx offset AnaCal Done! (2)(0x2)
+ GE Tx offset AnaCal Done! (3)(0x3)
+ GE Tx offset AnaCal Done! (2)(0x2)
+ GE Tx offset AnaCal Done! (2)(0x2)
+ GE Tx amp AnaCal Done! (4) (0x24)
+ GE Tx amp AnaCal Done! (5) (0x1b)
+ GE Tx amp AnaCal Done! (1) (0x1f)
+ GE Tx amp AnaCal Done! (3) (0x23)
+tcPhyVerLookUp 2476 9491
+ 7528 Ge,
+ [tcPhyInit] in  [tcPhyInit] out , r31 = (12, 0x0)
+ 7528 GbE eco_rev (0x1) &0xff(0x1)
+  GE R45 zcal_idx (28) (0x1c)
+  GE R45 AnaCal Done! (4) (0x41)(0xc1)
+  GE R45 zcal_idx (27) (0x1b)
+  GE R45 AnaCal Done! (5) (0x42)(0xc2)
+  GE R45 zcal_idx (27) (0x1b)
+  GE R45 AnaCal Done! (5) (0x42)(0xc2)
+  GE R45 zcal_idx (28) (0x1c)
+  GE R45 AnaCal Done! (4) (0x41)(0xc1)
+ GE Tx offset AnaCal Done! (1)(0x1)
+ GE Tx offset AnaCal Done! (2)(0x2)
+ GE Tx offset AnaCal Done! (3)(0x3)
+ GE Tx offset AnaCal Done! (1)(0x1)
+ GE Tx amp AnaCal Done! (4) (0x24)
+ GE Tx amp AnaCal Done! (7) (0x27)
+ GE Tx amp AnaCal Done! (14) (0x2e)
+ GE Tx amp AnaCal Done! (1) (0x21)
+eth: starting interface.
+netif_start_queue
+
+
+______ XPON_PHY init ______
+little endian
+NCPO_RECOVER 1, PHY_TX_TDC_HOLD_EN 1, NCPO_RECOVER_DBG_MSG 0
+===== xPON PHY Power_Saving Mode: ENABLE =====
+[42949394110ms][phy_init.c:531] xPON PHY initialization done
+
+Error! phy_I2C_read return value = 0
+u1DevAddr:0x70, u4WordAddr:0x170
+
+Error! phy_I2C_read return value = 0
+u1DevAddr:0x70, u4WordAddr:0x15c
+
+Error! phy_I2C_read return value = 0
+u1DevAddr:0x70, u4WordAddr:0x170
+EN757x not found!
+vendor id :
+vendor pn :
+PON PHY driver version is 210916.112.-1
+===== xPON PHY Power_Saving Mode: ENABLE =====
+vendor id :
+vendor pn :
+PON PHY scu_rst & reinit done!
+Ethernet port eth0 from Up to Down
+phy_status 0, 0, 0, 0, 0
+Ethernet port eth1 from Up to Down
+phy_status 0, 0, 0, 0, 0
+Ethernet port eth2 from Up to Down
+phy_status 0, 0, 0, 0, 0
+Ethernet port eth3 from Up to Down
+phy_status 0, 0, 0, 0, 0
+macType = 0
+tso_proc_init.
+xPON driver initialization
+Alloc data struct memory successful, 43540
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+the channel id_is must between 0 and 15
+get_wan_mac  [WAN_MAC_REDACTED]
+gre: GRE over IPv4 demultiplexor driver
+ip_gre: GRE over IPv4 tunneling driver
+ipip: IPv4 over IPv4 tunneling driver
+Offload_init :: Hello Wifi offload !!
+Entering: create_wifi_offload_netlink_sock
+GRE tunnel offload module init
+L2TP VPN offload module init
+
+soft_ratelimit_init
+Ralink HW NAT Module Enabled
+HWNAT Module enabled with Type:L2B/IPv4/IPv6/DS-LITE/6RD, foeSize:80B, foeNum:16384
+IP check use Black List
+ecnt_hwnat_ety_init : operator_id ALCLfe resource init start
+IPv6: ADDRCONF(NETDEV_UP): ecd0: link is not ready
+IPv6: ADDRCONF(NETDEV_CHANGE): ecd0: link becomes ready
+device ecd0 entered promiscuous mode
+enable=1,000000000000,actionType=0
+enable=1,000000000000,actionType=0
+init netlink in netlinkmsg.ko
+whnat_module_init(): module init and register callback for whnat
+create whnat_ctrl ok!!!
+wed_slot_map_get(): assign slot_id:0 for entry: 0!
+wed_slot_map_get(): assign slot_id:1 for entry: 1!
+
+ecnt_rps_napi_init===
+is_snoop_port port is 1 snoop_port_vector is 0 vlan is 0 vlan vector 0
+isL2isolationEnable:enabled_partial_snooping=0 ,snoop_port_bitmap =0 in_port=1 option82Enable=0
+board_type: G2426GA
+gpio_mgr_init succ
+Dying Gasp 0.31 init
+button_task_init: btn_get_cfgtbl success
+btn_poll_task_init: kthread_run btn_poll_task success
+btn_event_task_init: success
+Bosa read mod lut & cfg file from cfgfile ok!
+bosa init begin. sizeof(BOSA_PARAMS)= 128 sizeof(BOSA_MODLUT)= 256
+update mod lut:
+ 0: 263 263 263 263 263 263 263 263 263 263
+ 10: 263 265 265 265 265 265 265 265 266 266
+ 20: 266 266 266 266 266 266 266 266 266 266
+ 30: 266 266 268 268 269 269 269 271 272 272
+ 40: 274 274 275 277 279 280 282 283 285 288
+ 50: 291 294 297 300 305 308 312 315 320 324
+ 60: 331 337 343 349 353 360 366 372 376 383
+ 70: 389 395 399 406 410 416 422 427 433 439
+ 80: 445 450 456 462
+update bias lut: k = 8064
+ 0: 26 26 26 26 26 26 26 26 26 26
+ 10: 27 28 29 30 31 31 33 34 35 35
+ 20: 36 38 39 40 40 41 43 44 46 48
+ 30: 49 50 52 53 55 57 59 61 64 65
+ 40: 68 70 73 75 77 80 83 85 89 92
+ 50: 95 99 103 108 110 115 120 124 129 134
+ 60: 140 144 150 155 161 166 172 177 183 189
+ 70: 194 200 206 211 217 223 227 233 233 233
+ 80: 233 233 233 233
+DEBUG INFO REG_STA_CTRL1:0x80
+
+bosa init done.
+bosa driver version  1.1
+Ethernet port eth0 from Down to Up
+phy_status 2, 0, 0, 0, 0
+SCSI subsystem initialized
+usbcore: registered new interface driver usblp
+802.1Q VLAN Interface, v0.1
+[INFO fwdDrvInit 410]: loading fwddrv module...
+[INFO fwdDrvOperatorIDInit 198]: operator_id: ALCL
+igmpdrv k_igmp_drv_init
+igmpmap IgmpMapFilterConfig IPTV Filter mode changed from 1 to 5 , intf 0
+successfully insert igmp dev module
+DHCPDRV creating nl socket success!
+status:
+DSPCore[Ver:TVB1.0.15.300.23-19]
+[1] PCM V2.4 (Mar 16 2021 20:10:10)
+PCM_INT=37
+pcm[Ver:TVB1.0.15.300.23-19]
+lec[Ver:TVB1.0.15.300.23-19]
+Major Num:233, device: spi
+spi[Ver:TVB1.0.15.300.23-19]
+========fxs3 init start========
+========fxs3 init seperate start========
+ZSI
+[4294940038][slic][INFO][gpio_clocksrc_init:L2370]ZSI
+SPI Reset times:5
+pcm1 ch num:2 pcm2 ch num:0
+fxs[Ver:TVB1.0.15.300.23-25]
+[fxs_init_action](1327)noinit=0
+pcm1 ch num:2 pcm2 ch num:0
+Init fxsNum(2) + fxoNum(0) = slic_ch_num(2) , deviceNum(1)
+========fxs3 init complete========
+init mod-ksocket
+ksocket[Ver:TVB1.0.15.300.23-19]
+ortp[Ver:TVB1.0.15.300.23-19]
+init mod-acodec
+acodec[Ver:TVB1.0.15.300.23-19]
+init mod-foip3
+foip3[Ver:TVB1.0.15.300.23-19]
+is_snoop_port port is 1 snoop_port_vector is 0 vlan is 0 vlan vector 0
+isL2isolationEnable:enabled_partial_snooping=0 ,snoop_port_bitmap =0 in_port=1 option82Enable=0
+.init mod-vdsp for 2 channels 4 sessions
+vdsp[Ver:TVB1.0.15.300.23-22]
+
+===============================
+|| MTK DSP init successfully ||
+===============================
+
+dbgTool_init init v2.0
+pcmdump[Ver:TVB1.0.15.300.23-19]
+IFXOS, Version 1.5.19 (c) Copyright 2009, Lantiq Deutschland GmbH
+TAPI, Version 4.14.0.3, (c) 2001-2014 Lantiq Deutschland GmbH
+IFX DUSLIC XS device driver, version 1.0.0.4, (c) 2014 Lantiq Deutschland GmbH
+klpd: create proc entry
+init_userport: i: 0, name: eth0, ifindex: 9
+init_userport: i: 1, name: eth1, ifindex: 10
+init_userport: i: 2, name: eth2, ifindex: 11
+init_userport: i: 3, name: eth3, ifindex: 12
+init_userport: hcfg_drv_get LAN.4.INDEX, failed.
+eth port number 4
+[KLPD] the max pending pack:100
+klpdCoreInit : init klpd
+up port 0
+up port 1
+up port 2
+up port 3
+load the kmsg collect module 3FE49226IJJL04
+ramoops: using module parameters
+console [pstore-1] enabled
+pstore: Registered ramoops as persistent store backend
+ramoops: attached 0x3e0000@0x1ac20000, ecc: 0/0
+we already record the reboot type, for we just need to remove the newrecord str
+clean mtk PMC bfb00080 status
+we need to change the cpustuck reason time !
+sh: Dec: unknown operand
+Start secInit
+Start applications...
+init security
+Copy omci capability files...
+/usr/exe/mtk_setup.sh: line 112: copy_omci_cfg_files: not found
+Start appmgr...
+2
+[startup] appmgr  starting
+[startup] start nwf_pre_init.sh to start pcd
+[startup] runing /usr/exe/nwf_pre_init.sh &
+cat: can't open '/configs/valgrind_module.cfg': No such file or directory
+[startup] runing /bin/messagebus start &
+[startup] runing /sbin/msgmgr &
+Start_voice...
+2
+cp: can't stat '/usr/etc/alcatel/config/vpp_tr69': No such file or directory
+$Starting system message bus:
+Starting Process Control Daemon v1.1.6
+Copyright (C) 2010 Texas Instruments Incorporated
+Copyright (C) 2011 PCD Project - [http://www.rt-embedded.com/pcd](http://www.rt-embedded.com/pcd)
+pcd: Loaded 8 rules.
+pcd: Initialization complete.
+[startup] runing /sbin/ledmgr &
+[startup] runing /sbin/wifihostd &
+[startup] runing /sbin/ndk_wand &
+[startup] runing /sbin/ndk_appsd &
+/bin/sh: /sbin/ledmgr: not found
+[startup] loading cfgmgr
+[startup] runing /sbin/cfgmgr
+====================@Voice started@=================
+Start web server...
+system_call+150: touch /tmp/WLAN_IS_RUNNING
+Start diagnosis ...
+self test...
+ExtfsHashStr:[HASH_REDACTED]
+opid = ALCL
+partNumber = 3FE49239AAAA
+variant = AA
+
+ bssid = 00:00:00:00:00:01
+Ethernet port eth0 from Down to Up
+phy_status 2, 0, 0, 0, 0
+
+ bssid = 00:00:00:00:00:01
+[IPC_TIMER]Start timer ...
+>>>>>make_key 0x77312000
+>>>>>make_key 0x77566310
+rai0      no private ioctls.
+
+ndk_appsd starting ...
+rai0      no private ioctls.
+
+logrotate: Logdir /var/log/ missing
+ndk wand starting ...
+rgw_wan_init
+create /logs/sec for sec_engine
+NRAppSysConfig
+--------------------------------------------------------
+                    platform: others
+                 uplink_mode: gpon
+                  langw_name: br0
+             wan_prefix_name: pon+
+--------------------------------------------------------
+rsyslog start TZ ev PET+5
+Generating rsyslog.conf
+rsyslogd starting
+chmod /etc/linuxigd/*  and  /etc/upnpd.conf for upnpd run as user appService
+Daemon silent 120 second!
+[nbus][nbus][1621: 0x778f9000][1969-12-31-19:00:37][wa][ndk_wand][_nbus_MainLoop:582]Main thread errno address:0x778f946c
+>>>>>make_key 0x778f9000
+[nbus][nbus][1621: 0x7718a4f0][1969-12-31-19:00:37][wa][ndk_wand][thread_entry:486]Child thread errno address:0x7718a95c
+chmod: /etc/upnpd.conf: Read-only file system
+chown: /etc/upnpd.conf: Read-only file system
+cp: can't stat '/etc/xmpp.conf': No such file or directory
+chmod o+rw /tmp
+chmod o+rw /tmp/bdmf_sh_id
+chmod +t,o+rw /tmp/daemon
+chmod ug+rw,o-w /dev/scfg
+chmod o+r /dev/hcfg
+chmod o+rw /dev/led
+chmod ug+rw,o-w /dev/vlanctl
+chmod ug+rw,o-w /dev/flowstats
+chmod ug+rw,o-w /dev/brcmboard
+chmod o+r /dev/urandom
+chmod o+x /dev/cfgcli
+chmod o+rw /dev/null
+chmod ug+rw,o-w /dev/hcfg
+chmod ug+rw,o-w /dev/phy_adpt
+chmod ug+rw,o-w /dev/igmpdrv
+chmod +t,o+rwx,g+rwx /configs
+chmod o+rw /configs/image_version
+chmod -R ug+rw,o-w /configs/tr069_conf
+chmod -R ug+rw,o-w /configs/zeroman
+chmod ug+rwx,o-w /configs/usp.db
+chmod g+rw,o-w /configs/fresetOriginator.txt
+chmod -R ug+rw,o-w /configs/etc/tr069_conf
+chmod +t,o+rwx /logs
+chmod +t,o+rwx /flash
+chmod -R ug+w,o-w /flash/whw
+chmod -R ug+rw /etc/tr069_conf
+chown root:appService /logs/selog
+chown root:appService /logs/selog_
+chown root:appService /configs/tr069_conf
+chown root:appService /configs/auth_beacon
+chown -R root:appService /configs/etc/tr069_conf
+chown -R root:appService /configs/zeroman
+chown -R root:appService /configs/uniumd
+chown root:appService /configs/usp.db
+chown root:appService /configs/fresetOriginator.txt
+chown -R root:appService /flash/whw
+chown root:appService /dev/vlanctl
+chown root:appService /dev/flowstats
+chown root:appService /dev/brcmboard
+chown root:appService /dev/scfg
+chown root:appService /dev/hcfg
+chown root:appService /dev/phy_adpt
+chown root:appService /dev/igmpdrv
+chown -R root:appService /etc/tr069_conf
+init security
+secInit done
+startup data guardian ...
+rsyslogd: error: queue "main Q": queue.discardMark 98000 is set larger than queue.size [v8.2104.0 try [https://www.rsyslog.com/e/1000](https://www.rsyslog.com/e/1000) ]
+initMemoryMngt(): potsNum = 2, adjust_syssemi_size = 692224, adjust_sysheap_size = 614400
+
+ common_pools: need 149248 bytes memory
+ msgbuf_pool_appl: need 117584 bytes memorynr_commands=0,max_links=200
+redirect_mode_set 139 mode=2
+nr_commands=1,max_links=200
+nr_commands=2,max_links=200
+nr_commands=3,max_links=200
+SipwStartup, fetched maxPrtZips=2
+nr_commands=4,max_links=200
+=== MsgHandler::initTable : partNumber =3FE49239AAAA ===
+enter getCurrentLineMap...
+nr_commands=5,max_links=200
+
+ GVHW initialization, current onu_maxlines 2 is
+Use NSB intel SLIC driver for mtk
+nr_commands=6,max_links=200
+iptables: No chain/target/match by that name.
+[nbus][nbus][1629: 0x7770e330][1969-12-31-19:00:43][wa][ndk_appsd][_nbus_MainLoop:582]Main thread errno address:0x7770e79c
+nf_nat_ftp is not in.nf_conntrack_ftp is not in.nf_nat_tftp is not in.nf_conntrack_tftp is not in.nf_nat_h323 is not in.nf_conntrack_h323 is not in.nf_nat_sip is not in.nf_conntrack_sip is not in.nf_nat_rtsp is not in.nf_conntrack_rtsp is not in.nf_nat_pptp is not in.nf_conntrack_pptp is not in.nf_conntrack_proto_gre is not in.>>>>>make_key 0x7770e330
+[nbus][nbus][1629: 0x76f8e4f0][1969-12-31-19:00:43][wa][ndk_appsd][thread_entry:486]Child thread errno address:0x76f8e95c
+[startup] cfgmgr is running
+can't open configuration file [//etc/vtysh.conf]
+
+Hello, Welcome to User CLI (version 0.95).
+
+user> [startup] cfgmgr start loading DB
+Create sipwQ =65538
+nr_commands=7,max_links=200
+VDSP_GetInstance:292
+nr_commands=8,max_links=200
+
+#sipcommon_root start
+nr_commands=9,max_links=200
+
+#InitCommon start
+nr_commands=10,max_links=200
+nr_commands=11,max_links=200
+[GDI] Change log level to (EVA_LOG_ERR).
+nr_commands=12,max_links=200
+[sys] yapi registerContainer(cid): 4
+leave tm_event()
+nr_commands=13,max_links=200
+nr_commands=14,max_links=200
+nr_commands=15,max_links=200
+
+#pmc start
+
+#vm start
+
+#linetest start
+
+SLID Enablednr_commands=16,max_links=200
+/configs/keyparam does not exist
+[startup] cfgmgr after loading database
+PM :: ERROR TRACE : In Function extractVoipGenericData [containerExtraction.cc:445] :  XML param autoServerFoTimer not found. Set to  default value 86400
+
+tr181_enabled: TR181 = 0
+start load custom config
+
+Wan System Configuration
+=======================================================
+                       model: 0
+             default_gw_mode: 0
+    static_default_gw_ifname:
+         policy_routing_mode: 1
+                    dns_mode: 1
+               serial_number: [SN_REDACTED]
+                         oui: 184593
+           ppp_con_lost_mode: 0
+                 operator_id: ALCL
+             sn_in_op60_rule: 0
+          dhcp_interval_mode: 0
+                 enable_garp: 1
+          op60_operator_mode: 1
+         dhcp_max_init_timer: 0
+         dhcp_max_sess_timer: 16
+            uplink_work_mode: Normal
+            is_brg_supported: 0
+              tr069_table_id: 101
+               voip_table_id: 100
+               iptv_table_id: 102
+             lan_bridge_name: br0
+=======================================================
+[startup] cfgmgr syncdata2rgwd
+enable FixedWanMac Func by App.
+[startup] cfgmgr syncdata2rgwd done
+sal_netModelInit:L2005 [DEBUG]: to be implemented for brcm
+Fill DB initial values.
+ERR sal_hgu_init: t=51:161 Invoked
+Function stl_LogServerObject() is called
+Function stl_LogServerObject() is called
+Function stl_LogServerObject() is called
+Function stl_LogServerObject() is called
+Function stl_LogServerObject() is called
+Function stl_LogServerObject() is called
+Function stl_LogServerObject() is called
+InstanceAlias is OFF
+>>>>>make_key 0x779ce000
+[startup] cfgmgr entering main loop
+sh: /sbin/agent: not found
+init usb succeed!
+[startup stage1_boot 0/91] -> cfgmgr cfg_bootevtmgr
+[startup] cfgmgr find_voip_interface out
+[startup] cfgmgr VOIP wan found at IP WAN 1.1
+[startup] cfgmgr running /sbin/evtmgr -i pon_881_0_1 &
+[nbus][nbus][1949: 0x770bc310][1969-12-31-19:00:52][wa][ndk_ramond][_nbus_MainLoop:582]Main thread errno address:0x770bc778
+>>>>>make_key 0x770bc310
+[nbus][nbus][1949: 0x76e63500][1969-12-31-19:00:52][wa][ndk_ramond][thread_entry:486]Child thread errno address:0x76e63968
+[startup stage1_boot 0/91] <- cfgmgr cfg_bootevtmgr [110ms]
+[startup stage1_boot 1/91] -> cfgmgr cfg_bootUplinkMgr
+[startup stage1_boot 1/91] <- cfgmgr cfg_bootUplinkMgr [17ms]
+[startup stage1_boot 2/91] -> cfgmgr cfg_bootDeviceInfo
+[startup] cfgmgr: InternetGatewayDevice.DeviceInfo.X_ASB_COM_AbstractSerialNumber is [SN_REDACTED]
+[startup] evtmgr: starting with voip interface: pon_881_0_1
+[startup stage1_boot 2/91] <- cfgmgr cfg_bootDeviceInfo [549ms]
+[startup stage1_boot 3/91] -> cfgmgr cfg_bootUps
+[startup stage1_boot 3/91] <- cfgmgr cfg_bootUps [15ms]
+[startup stage1_boot 4/91] -> cfgmgr cfg_bootportMgr
+[startup stage1_boot 4/91] <- cfgmgr cfg_bootportMgr [24ms]
+[startup stage1_boot 5/91] -> cfgmgr cfg_bootomciMgr
+[startup stage1_boot 5/91] <- cfgmgr cfg_bootomciMgr [89ms]
+[startup stage1_boot 6/91] -> cfgmgr cfg_bootcfmMgr
+[startup stage1_boot 6/91] <- cfgmgr cfg_bootcfmMgr [21ms]
+[startup stage1_boot 7/91] -> cfgmgr cfg_bootPreCfgFlag
+[startup stage1_boot 7/91] <- cfgmgr cfg_bootPreCfgFlag [0ms]
+[startup stage1_boot 9/91] -> cfgmgr cfg_bootCleanWanData
+ UPS main() is starting........
+UPS.NUMS = 0
+ PortMgr main() is starting........
+isInitializedCfmTxRx
+[startup] evtmgr: enter main loop.
+cfm_register_callback init succeeded, error = 0x00000000
+Creating MsgQueueID 196614 successfully, used to receive msg from OMCIMGR and dbg_ethOAM to CFMMGR
+Creating cfmProtocol_queueId 229383 successfully, used to send msg from dbg_ethOAM and timer to CFM protocol
+ProtQID 229383 is used to send pkt and cfg msg to CFM protocol
+EthOAM -> ethOAM_RawSock_Init() -> OK
+[12-31 19:00:54][OMCI]OMCI_LIB: Parser:parser_pid != 0
+[12-31 19:00:54][OMCI]isInitializedParser()
+[startup] evtmgr: starting with voip interface: pon_881_0_1
+evtmgr message type:512
+    callback: MSG_NETLINK_MTK_ASSOC_EVENT_5G <--> processWLANDeviceAssociatedEvent
+evtmgr message type:513
+    callback: MSG_NETLINK_MTK_DISASSOC_EVENT_5G <--> processWLANDeviceDeAssociatedEvent
+evtmgr message type:514
+    callback: MSG_NETLINK_MTK_DEAUTH_EVENT_5G <--> processWLANDeviceDeAssociatedEvent
+evtmgr message type:8193
+    callback: MSG_NETLINK_WLAN_BTN_PUSHED <--> processWlanbutton
+evtmgr message type:8194
+    callback: MSG_NETLINK_WPS_BTN_PUSHED <--> processWPSPushbutton
+evtmgr message type:8200
+    callback: MSG_NETLINK_XDSL_LINK_STATUS <--> process_xdsl_link_status
+evtmgr message type:8201
+    callback: MSG_NETLINK_FRAGMENT_RECEIVED_MSG <--> processFragmentReceivedMsg
+evtmgr message type:8202
+    callback: MSG_NETLINK_ITMS_RESTORE_CFG <--> processRestoreCfgMessage
+evtmgr message type:8203
+    callback: MSG_NETLINK_ETH_LINK_UP <--> processETHLinkUpMessage
+evtmgr message type:8204
+    callback: MSG_NETLINK_ETH_LINK_DOWN <--> process_eth_link_down
+evtmgr message type:8208
+    callback: MSG_NETLINK_XDSL_RPF_STATUS <--> processXdslRPFStatus
+evtmgr message type:8209
+    callback: MSG_NETLINK_USB_STORAGE_PROBE <--> processUsbStorageProbeMessage
+evtmgr message type:8210
+    callback: MSB_NETLINK_USB_STORAGE_REMOVE <--> processUsbStorageRemoveMessage
+evtmgr message type:8211
+    callback: MSG_NETLINK_USB_SERIAL_PROBE <--> processUsbSerialProbeMessage
+evtmgr message type:8212
+    callback: MSB_NETLINK_USB_SERIAL_REMOVE <--> processUsbSerialRemoveMessage
+evtmgr message type:8213
+    callback: MSG_NETLINK_WPS_5G_BTN_PUSHED <--> process5GWPSPushbutton
+evtmgr message type:8216
+    callback: MSG_NETLINK_GARP_RECEIVE <--> processGarpReceive
+evtmgr message type:8217
+    callback: MSG_NETLINK_LEARNT_MAC_RECEIVE <--> notify_eoc_mac_addr_learnt
+evtmgr message type:8224
+    callback: MSG_NETLINK_LAN_LOOPBACK_RECEIVE <--> notify_eoc_loopback_detect
+evtmgr message type:8240
+    callback: MSG_NETLINK_ONU_EVENT_TOD <--> processTodEvent
+evtmgr message type:8241
+    callback: MSG_NETLINK_ONU_EVENT_SYNCE <--> processSynceEvent
+evtmgr message type:8242
+    callback: MSG_NETLINK_PHY_RESET <--> processPhyResetEvent
+evtmgr message type:8243
+    callback: MSG_NETLINK_ONU_EVENT_LEAP <--> processLeapEvent
+evtmgr message type:8244
+    callback: MSG_NETLINK_1PPS_TOD_OUTPUT <--> process1ppsTodOutputEvent
+evtmgr message type:8272
+    callback: MSG_NETLINK_UPSTREAM_TUNING_COMPLETED <--> processUpstreamTuningCompletedEvent
+evtmgr message type:12297
+    callback: MSG_NETLINK_DC_RESTORE_CFG <--> processDCRestoreCfgMessgae
+evtmgr message type:12298
+    callback: MSG_NETLINK_SOFT_RESET_BTN_PUSHED <--> processResetButtonMessage
+evtmgr message type:16384
+    callback: MSG_TX_FAIL <--> processTXFailMessage
+evtmgr message type:16385
+    callback: MSG_NETLINK_SIMCARD_PLUG_CFG <--> processSimCardIn
+evtmgr message type:16386
+    callback: MSG_NETLINK_SIMCARD_PULL_CFG <--> processSimCardPull
+evtmgr message type:16387
+    callback: MSG_NETLINK_ROGUE_ONU <--> process_rogue_onu_msg
+evtmgr message type:16388
+    callback: MSG_NETLINK_SAVE_TRANS_SD_TIME <--> process_shutdown_transmitter_time
+evtmgr message type:16396
+    callback: NETLINK_MSG_5G_WLAN_BTN_PUSHED <--> process5GWlanbutton
+evtmgr message type:20480
+    callback: MSG_NETLINK_BUTTON_EVENT <--> processButtonEventMessage
+evtmgr message type:20481
+    callback: MSG_NETLINK_WSC_CONFIG_INFO <--> processWSCconfigInfo
+evtmgr message type:20482
+    callback: MSG_NETLINK_MTK_ASSOC_EVENT_2G <--> processWLANDeviceAssociatedEvent
+evtmgr message type:20483
+    callback: MSG_NETLINK_MTK_DISASSOC_EVENT_2G <--> processWLANDeviceDeAssociatedEvent
+evtmgr message type:20484
+    callback: MSG_NETLINK_MTK_DEAUTH_EVENT_2G <--> processWLANDeviceDeAssociatedEvent
+evtmgr message type:20485
+    callback: MSG_NETLINK_MTK_WSC_START <--> processWSCstart
+evtmgr message type:24577
+    callback: MSG_NETLINK_ONU_PREV_STATE_O1 <--> process_o7_prev_state
+evtmgr message type:24578
+    callback: MSG_NETLINK_ONU_PREV_STATE_O2 <--> process_o7_prev_state
+[12-31 19:00:54][OMCI]OMCI_LIB: RSSI_lib_get SFP_WAN0 RSSI_PON_CHANNEL failed
+evtmgr message type:24579
+    callback: MSG_NETLINK_ONU_PREV_STATE_O3 <--> process_o7_prev_state
+evtmgr message type:24580
+    callback: MSG_NETLINK_ONU_PREV_STATE_O4 <--> process_o7_prev_state
+evtmgr message type:24581
+    callback: MSG_NETLINK_ONU_PREV_STATE_O5 <--> process_o7_prev_state
+evtmgr message type:24582
+    callback: MSG_NETLINK_ONU_PREV_STATE_O6 <--> process_o7_prev_state
+evtmgr message type:24583
+    callback: MSG_NETLINK_ONU_PREV_STATE_O7 <--> process_o7_prev_state
+evtmgr message type:24584
+    callback: MSG_NETLINK_ONU_PREV_STATE_O8 <--> process_o7_prev_state
+evtmgr message type:24585
+    callback: MSG_NETLINK_ONU_PREV_STATE_O9 <--> process_o7_prev_state
+evtmgr message type:24586
+    callback: MSG_NETLINK_ONU_PREV_STATE_O2_3 <--> process_o7_prev_state
+[12-31 19:00:54][OMCI]parser: opId is ALCL
+[12-31 19:00:54][OMCI]InitOmciLogRecord: Malloc omciMsg buffer success, buffer size is 10240
+[12-31 19:00:54][OMCI](OmciMsgRxTx) Supports Ext OMCC version (0)
+nr_commands=17,max_links=200
+[startup stage1_boot 9/91] <- cfgmgr cfg_bootCleanWanData [2107ms]
+[startup stage1_boot 10/91] -> cfgmgr cfg_bootPsemgr
+[startup stage1_boot 10/91] <- cfgmgr cfg_bootPsemgr [0ms]
+[startup stage1_boot 11/91] -> cfgmgr cfg_bootBOOTPSEC
+[startup stage1_boot 11/91] <- cfgmgr cfg_bootBOOTPSEC [3ms]
+[startup stage1_boot 13/91] -> cfgmgr cfg_bootIGMPJoin
+sh: can't create /proc/kum_igmp: nonexistent directory
+[startup stage1_boot 13/91] <- cfgmgr cfg_bootIGMPJoin [15ms]
+[startup stage1_boot 14/91] -> cfgmgr cfg_bootHguLan
+
+libONU_HGUSinglePort() PPTP=All
+[12-31 19:00:55][OMCI]********OMCI Config Data Begin****************
+[12-31 19:00:55][OMCI]****ONU Type    : 1
+[12-31 19:00:55][OMCI]****Board Type  : G-2426G-A
+[12-31 19:00:55][OMCI]****max lan num : 4
+[12-31 19:00:55][OMCI]****max wReset igmp snooping.
+ifi num: 8
+[12-31 19:00:55][OMCI]****max wifi id start: 4
+[12-31 19:00:55][OMCI]****check wifi state: no
+[12-31 19:00:55][OMCI]****voip stream map port: 13
+****wifi port number: 8
+[12-31 19:00:55][OMCI]****port 0 config by omci: 0
+[12-31 19:00:55][OMCI]****port 1 config by omci: 0
+[12-31 19:00:55][OMCI]****port 2 config by omci: 0
+[12-31 19:00:55][OMCI]****port 3 config by omci: 0
+[12-31 19:00:55][OMCI]****port 4 config by omci: 0
+[12-31 19:00:55][OMCI]****port 5 config by omci: 0
+[12-31 19:00:55][OMCI]****port 6 config by omci: 0
+[12-31 19:00:55][OMCI]****port 7 config by omci: 0
+[12-31 19:00:55][OMCI]****port 8 config by omci: 0
+[12-31 19:00:55][OMCI]****port 9 config by omci: 0
+[12-31 19:00:55][OMCI]****port 10 config by omci: 0
+[12-31 19:00:55][OMCI]****port 11 config by omci: 0
+[12-31 19:00:55][OMCI]****dscp to Pbit for untag Config By OMCI: yes
+[12-31 19:00:55][OMCI]****support double tag rules us: yes
+[12-31 19:00:55][OMCI]****support double tag rules ds: yes
+[12-31 19:00:55][OMCI]****support veip double tag rules us: yes
+[12-31 19:00:55][OMCI]****support veip double tag rules ds: yes
+[12-31 19:00:55][OMCI]****support pbit Unmatch Rules: yes
+[12-31 19:00:55][OMCI]****support Bcast Unmatch Rules: no
+[12-31 19:00:55][OMCI]****support omci manage HGU port: no
+[12-31 19:00:55][OMCI]****HGU single port: false
+[12-31 19:00:55][OMCI]****support omci replace after ranging: no
+[12-31 19:00:55][OMCI]****support Dynamic Tpid: no
+[12-31 19:00:55][OMCI]****support Cox: no
+[12-31 19:00:55][OMCI]****factory mode: 0
+[12-31 19:00:55][OMCI]****support 1588: no
+[12-31 19:00:55][OMCI]****support SyncE: no
+[12-31 19:00:55][OMCI]****downstream behavior: legacy
+[12-31 19:00:55][OMCI]****support telnet by IPHOST: no
+[12-31 19:00:55][OMCI]****support reporting 10G port on slot1: no
+[12-31 19:00:55][OMCI]****enable or disable all ports TLS: no
+[12-31 19:00:55][OMCI]****OMCC version: 0xa3
+[12-31 19:00:55][OMCI]****zteOltSplIgmpQryVid: 0
+[12-31 19:00:55][OMCI]****report loop detect alarm for RG: no
+[12-31 19:00:55][OMCI]****OMCI spec: Nokia
+[12-31 19:00:55][OMCI]********OMCI Config Data End****************
+[12-31 19:00:55][OMCI]   user_port    class       domain
+[12-31 19:00:55][OMCI]===================================
+[12-31 19:00:55][OMCI]      1          ETH         HGU
+[12-31 19:00:55][OMCI]      2          ETH         HGU
+[12-31 19:00:55][OMCI]      3          ETH         HGU
+[12-31 19:00:55][OMCI]      4          ETH         HGU
+[12-31 19:00:55][OMCI]      1         WIFI         HGU
+[12-31 19:00:55][OMCI]      2         WIFI         HGU
+[12-31 19:00:55][OMCI]      3         WIFI         HGU
+[12-31 19:00:55][OMCI]      4         WIFI         HGU
+[12-31 19:00:55][OMCI]      5         WIFI         HGU
+[12-31 19:00:55][OMCI]      6         WIFI         HGU
+[12-31 19:00:55][OMCI]      7         WIFI         HGU
+[12-31 19:00:55][OMCI]      8         WIFI         HGU
+[12-31 19:00:55][OMCI]      13         POTS         SFU
+[12-31 19:00:55][OMCI]      1         UNKW         HGU
+[12-31 19:00:55][OMCI]===================================
+Set inetnert LED mode is same: 0
+opid = ALCL
+partNumber = 3FE49239AAAA
+variant = AA
+opid = ALCL
+partNumber = 3FE49239AAAA
+variant = AA
+libigmp_getPacketIsolation() get packet isolation is 1
+[12-31 19:00:55][OMCI]InitPortStream() maxPort=13, enet=12,moca=0
+[12-31 19:00:55][OMCI]InitPortStream:: ONU type is HGU
+[12-31 19:00:55][OMCI]Use extend flow service
+EthManageItf::getInstance: without switch.
+Bridge-Interface:[1]'s type:[1].
+hal_eth_set_port_domain userport 1, domain isHGU 1 ,type:0
+hal_eth_cfg_port_forwarding_mode not required for mtk....
+Bridge-Interface:[2]'s type:[1].
+hal_eth_set_port_domain userport 2, domain isHGU 1 ,type:0
+hal_eth_cfg_port_forwarding_mode not required for mtk....
+Bridge-Interface:[3]'s type:[1].
+hal_eth_set_port_domain userport 3, domain isHGU 1 ,type:0
+hal_eth_cfg_port_forwarding_mode not required for mtk....
+Bridge-Interface:[4]'s type:[1].
+hal_eth_set_port_domain userport 4, domain isHGU 1 ,type:0
+hal_eth_cfg_port_forwarding_mode not required for mtk....
+Bridge-Interface:[1]'s type:[1].
+hal_eth_set_port_domain userport 1, domain isHGU 1 ,type:1
+hal_eth_cfg_port_forwarding_mode not required for mtk....
+Bridge-Interface:[2]'s type:[1].
+hal_eth_set_port_domain userport 2, domain isHGU 1 ,type:1
+hal_eth_cfg_port_forwarding_mode not required for mtk....
+Bridge-Interface:[3]'s type:[1].
+hal_eth_set_port_domain userport 3, domain isHGU 1 ,type:1
+hal_eth_cfg_port_forwarding_mode not required for mtk....
+Bridge-Interface:[4]'s type:[1].
+hal_eth_set_port_domain userport 4, domain isHGU 1 ,type:1
+hal_eth_cfg_port_forwarding_mode not required for mtk....
+Bridge-Interface:[5]'s type:[1].
+hal_eth_set_port_domain userport 5, domain isHGU 1 ,type:1
+hal_eth_cfg_port_forwarding_mode not required for mtk....
+Bridge-Interface:[6]'s type:[1].
+hal_eth_set_port_domain userport 6, domain isHGU 1 ,type:1
+hal_eth_cfg_port_forwarding_mode not required for mtk....
+Bridge-Interface:[7]'s type:[1].
+hal_eth_set_port_domain userport 7, domain isHGU 1 ,type:1
+hal_eth_cfg_port_forwarding_mode not required for mtk....
+Bridge-Interface:[8]'s type:[1].
+hal_eth_set_port_domain userport 8, domain isHGU 1 ,type:1
+hal_eth_cfg_port_forwarding_mode not required for mtk....
+is_xfpsed: /etc/dhcpsnoop.conf: No such file or directory
+: sfp_get_type fail, ret=-1
+RSSI_lib_get: getSFPPartNumber failed
+sed: /etc/dhcpsnoop.conf: No such file or directory
+>>>>>>>>printThresh
+       ponRxHighThresh       = -6.000000
+       ponRxLowThresh        = -28.900000
+       ponTxHighThresh       = 6.500000
+       ponTxLowThresh        = -0.500000
+       ponBiasHighThresh     = 100.000000
+       ponBiasLowThresh      = 0.000000
+       ponTempLowThresh      = -50.000000
+       ponTempHighThresh     = 95.000000
+       ponVolHighThresh      = 3.600000
+       ponVolLowThresh       = 3.000000
+       ponTempLowWarnThresh  = -45.000000
+       ponTempHighWarnThresh = 90.000000
+       ponVolHighWarnThresh  = 3.500000
+       ponVolLowWarnThresh   = 3.100000
+       ponBiasHighWarnThresh = 80.000000
+       ponBiasLowWarnThresh  = 0.000000
+       ponRxHighWarnThresh   = -7.000000
+       ponRxlLowWarnThresh   = -28.000000
+       ponTxHighWarnThresh   = 6.000000
+       ponTxLowWarnThresh         = 0.000000
+>>>>>>>>printThresh
+       ponRxHighThresh       = -6.000000
+       ponRxLowThresh        = -28.900000
+       ponTxHighThresh       = 6.500000
+       ponTxLowThresh        = -0.500000
+       ponBiasHighThresh     = 100.000000
+       ponBiasLowThresh      = 0.000000
+       ponTempLowThresh      = -50.000000
+       ponTempHighThresh     = 95.000000
+       ponVolHighThresh      = 3.600000
+       ponVolLowThresh       = 3.000000
+       ponTempLowWarnThresh  = -45.000000
+       ponTempHighWarnThresh = 90.000000
+       ponVolHighWarnThresh  = 3.500000
+       ponVolLowWarnThresh   = 3.100000
+       ponBiasHighWarnThresh = 80.000000
+       ponBiasLowWarnThresh  = 1.000000
+       ponRxHighWarnThresh   = -8.000000
+       ponRxlLowWarnThresh   = -28.000000
+       ponTxHighWarnThresh   = 6.400000
+       ponTxLowWarnThresh         = 0.500000
+PORT_CONFIG_DATA message received
+[12-31 19:00:55][OMCI]reset_all_tsched ...
+timer created successfully with id b70f18
+timer created successfully with id b70fa8
+Voice Service PortMgr Created!
+timer created successfully with id b71180
+timer created successfully with id b71210
+Eth Service PortMgr Created!
+timer created successfully with id b70fb8
+timer created successfully with id b713a8
+Wifi PortMgr Created!
+timer created successfully with id b71220
+timer created successfully with id b71548
+Usb PortMgr Created!
+free one time entry
+killall: ndk_udhcpd: no process killed
+Dec 31 19:00:56 [ERROR] hal_itf_qos.cc:163 OperatorID=ALCL
+macMT7530Setqosparam(): port 1 qos_mode 0
+hamacMT7530Setqosparam(): port 2 qos_mode 0
+l_qos_init_macMT7530Setqosparam(): port 3 qos_mode 0
+dsmacMT7530Setqosparam(): port 4 qos_mode 0
+_qos_switch: port 0, rt 0
+hal_qos_init_ds_qos_switch: port 1, rt 0
+hal_qos_init_ds_qos_switch: port 2, rt 0
+hal_qos_init_ds_qos_switch: port 3, rt 0
+dhcpd - pid 2140, server: 0, start: c0a80140, end: c0a801fd, max_lease: 254, interface: br0, lease: 86400
+Sorry, rule does not exist.
+done
+done
+done
+done
+done
+done
+done
+done
+device br0 already exists; can't create bridge with the same name
+done
+done
+done
+done
+done
+done
+done
+done
+done
+ifconfig: SIOCGIFFLAGS: No such device
+be ready to create the interface:[gpon0][gpon0.ani][0].
+be ready to get the interface:[gpon0.ani],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: gpon0.ani is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+be ready to create the interface:[gpon0.ani][veip0][0].
+be ready to get the interface:[veip0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: veip0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+done
+be ready to create the interface:[gpon0.ani][voip0][0].
+be ready to get the interface:[voip0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: voip0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+done
+done
+done
+done
+done
+done
+done
+done
+done
+done
+be ready to create the interface:[eth0][eth0.0][0].
+be ready to get the interface:[eth0.0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: eth0.0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+done
+
+JON: rut_initHguAddLan2Bridge...., vif_name is: eth0.0
+done
+done
+done
+done
+done
+done
+be ready to create the interface:[eth1][eth1.0][0].
+be ready to get the interface:[eth1.0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: eth1.0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+done
+
+JON: rut_initHguAddLan2Bridge...., vif_name is: eth1.0
+done
+done
+done
+done
+[12-31 19:00:58][OMCI]saveMsgQueueInfo qid=491535,key=0x30040936
+[12-31 19:00:58][OMCI]save new key=0x30040936, qid=491535 to /tmp/omci.q.log
+[12-31 19:00:58][OMCI]OmciMain: PloamCreateOmciConutShm create OMCI_MSG_COUNTER_SHM_KEYID successfully
+[12-31 19:00:58][OMCI]OmciMain: CreateOmciConutShm create OMCI_MSG_COUNTER_SHM_KEYID successfully
+[12-31 19:00:58][OMCI]thread_id=1948349680
+[12-31 19:00:58][OMCI]saveMsgQueueInfo qid=458766,key=0x1040936
+[12-31 19:00:58][OMCI]save new key=0x1040936, qid=458766 to /tmp/omci.q.log
+libQos_GetOmciQosInfo() get omci qos config is 0
+enter hal_lpd_init
+[12-31 19:00:58][OMCI]evtNotifyHandleFunInit ...
+[12-31 19:00:58][OMCI]CfgmgrevtNotifyHandleFunInit ...
+libigmp_GetIGMPMaxGroups() get igmp max group is 256
+[12-31 19:00:58][OMCI]configMcastFlow ...
+[12-31 19:00:58][OMCI]pid=2125
+be ready to create the interface:[eth2][eth2.0][0].
+be ready to get the interface:[eth2.0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: eth2.0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+lib_get_voipType voiceType 1
+lib_get_WifiAsPPTP_Status() get PreferWifiAsPPTP is 1
+lib_get_WifiAsDot11_Status() get PreferWifiAsdot11 is 0
+lib_get_WifiAsDot11_Status() get PreferWifiAsdot11 is 0
+
+JON: rut_initHguAddLan2Bridge...., vif_name is: eth2.0
+[12-31 19:00:59][OMCI]ConvLayer: enter omci_cvp_proxy_init.
+[12-31 19:00:59][OMCI]ConvLayer: ONU works with tr069 mode.
+[12-31 19:00:59][OMCI]OMCI_CVP_PROXY_INIT_FAILURE
+[12-31 19:00:59][OMCI]omci_get_cvp_msg_queue failed to get the CVP qid: ftok() returned -1
+[12-31 19:00:59][OMCI]saveMsgQueueInfo qid=589842,key=0x10001
+[12-31 19:00:59][OMCI]save new key=0x10001, qid=589842 to /tmp/omci.q.log
+[12-31 19:00:59][OMCI]OMCI_LIB: Success to create OMCI mib upload share memory, pointer 0x72a04000
+be ready to create the interface:[eth3][eth3.0][0].
+be ready to get the interface:[eth3.0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: eth3.0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+ds_sec=-1
+ Inside GatewayUniSupp_1Itf::GatewayUniSupp_1Itf constructor
+[12-31 19:00:59][OMCI]checkPonLEDStatus:Fiber disconnected
+
+JON: rut_initHguAddLan2Bridge...., vif_name is: eth3.0
+[12-31 19:00:59][OMCI]special_process_depended_board: call swdl_commit.
+PWRSHED_ATTR_SET message received!
+PwrShed Timers are eth<0> pots<0> ces<0> video<0> xdsl<0> restore<0>, and batteryStatus is <0>
+[12-31 19:00:59][OMCI]>>>>getSwVerInfo(),imageBank:0,version:3FE49226IJKI11
+[12-31 19:00:59][OMCI]special_process_depended_board: call swdl_commit.
+[12-31 19:00:59][OMCI]OMCI_LIB: Got swImageInfo = 1c, standby = 0
+[12-31 19:00:59][OMCI]OMCI_LIB: Got swImageInfo = 1c, standby = 2
+[12-31 19:00:59][OMCI]OMCI_LIB: Got swImageInfo = 1c, standby = 4
+[12-31 19:00:59][OMCI]OMCI_LIB: OmciMain:: got 'ONU_SWIMAGE_INFO' with value 0x1c
+[12-31 19:00:59][OMCI]>>>>getSwVerInfo(),imageBank:1,version:3FE49226IJJL04
+[12-31 19:00:59][OMCI]>>>>getSwVerInfo,swid=2,get image failed. reason=1
+[12-31 19:00:59][OMCI]OMCI_LIB: OmciMain:: got 'ONU_SWIMAGE_INFO' with value 0x1c
+[12-31 19:00:59][OMCI]>>>>getSwVerInfo(),imageBank:3,version:XMLTRCL014
+[12-31 19:00:59][OMCI]>>>>getSwVerInfo,swid=4,get image failed. reason=1
+[12-31 19:00:59][OMCI]OMCI_LIB: OmciMain:: got 'ONU_SWIMAGE_INFO' with value 0x1c
+[12-31 19:00:59][OMCI]>>>>getSwVerInfo(),imageBank:5,version:CFGTRCL002
+[12-31 19:00:59][OMCI]getLoidAuthInfo() exit @ 0m:59s:711ms, [LOID_AUTH_REDACTED]
+[12-31 19:00:59][OMCI] - create_instance_auto()  act_plugInUnitType = 48
+[12-31 19:00:59][OMCI] - create_instance_auto()  act_plugInUnitType = 47
+ create auto instanmce gateway uni ME succesful
+ create auto instanmce gateway uni ME succesful
+ create auto instanmce gateway uni ME succesful
+ create auto instanmce gateway uni ME succesful
+ create auto instanmce gateway uni ME succesful
+ create auto instanmce gateway uni ME succesful
+ create auto instanmce gateway uni ME succesful
+ create auto instanmce gateway uni ME succesful
+ create auto instanmce gateway uni ME succesful
+ create auto instanmce gateway uni ME succesful
+ create auto instanmce gateway uni ME succesful
+ create auto instanmce gateway uni ME succesful
+[12-31 19:00:59][OMCI]OMCI_LIB: OMCI spec is Nokia, create Nokia private ME instances
+[12-31 19:00:59][OMCI]getLoidAuthInfo() exit @ 0m:59s:821ms, [LOID_AUTH_REDACTED]
+[12-31 19:00:59][OMCI]>>>>configLoopDetect(mgmt=1,close_mode=1,detect_interval=2000,rcv_interval=300)
+Sorry, rule does not exist.
+ Mib Upload for GatewayUniSupp_1Itf ME
+get slid pwd: [SLID_PWD_HEX_REDACTED]
+hal_mtk_activate_gponlink:33 ret=0
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+sed: /etc/dhcpsnoop.conf: No such file or directory
+sed: /etc/dhcpsnoop.conf: No such file or directory
+dhcpd - pid 2439, server: 0, start: c0a80140, end: c0a801fd, max_lease: 254, interface: br0, lease: 86400
+[startup] cfgmgr insertModuleInfo
+[startup] cfgmgr insertModuleInfo done
+[startup] cfgmgr rut_setupFireWallChain
+[startup] iptables-restore: [SETUP_CHAIN] xtables-multi iptables-restore -n /tmp/iptablesV4_1842_1
+[Minging]remove /tmp/iptablesV4_1842_1
+[iptables-restore] restore /tmp/iptablesV4_1842_1(65 entries) took 0.52s, totalCmd took 0.75.
+[startup] cfgmgr rut_setupIpv4DosProtection
+[startup] iptables-restore: [DOS_PROT_TCP] xtables-multi iptables-restore -n /tmp/iptablesV4_1842_2
+[Minging]remove /tmp/iptablesV4_1842_2
+[iptables-restore] restore /tmp/iptablesV4_1842_2(6 entries) took 0.106s, totalCmd took 0.181.
+[startup] iptables-restore: [SUB_DOS_PROT] xtables-multi iptables-restore -n /tmp/iptablesV4_1842_3
+[Minging]remove /tmp/iptablesV4_1842_3
+[iptables-restore] restore /tmp/iptablesV4_1842_3(15 entries) took 0.55s, totalCmd took 0.236.
+[startup] iptables-restore: [SUB_DOS_PROT] xtables-multi iptables-restore -n /tmp/iptablesV4_1842_4
+[Minging]remove /tmp/iptablesV4_1842_4
+[iptables-restore] restore /tmp/iptablesV4_1842_4(7 entries) took 0.48s, totalCmd took 0.284.
+iptables v1.4.16.3: Couldn't find match `unclean'
+
+Try `iptables -h' or 'iptables --help' for more information.
+[startup] cfgmgr rut_setupIpv4DosProtection done
+[Minging]remove /tmp/iptablesV6_1842_1
+[iptables-restore-v6] restore /tmp/iptablesV6_1842_1(95 entries) took 0.106s, totalCmd took 0.866.
+[startup] cfgmgr rut_setupFireWallChain done
+iptables: No chain/target/match by that name.
+[startup] iptables-restore: [NAT] xtables-multi iptables-restore -n /tmp/iptablesV4_1842_5
+[Minging]remove /tmp/iptablesV4_1842_5
+[iptables-restore] restore /tmp/iptablesV4_1842_5(30 entries) took 0.45s, totalCmd took 1.257.
+[startup] cfgmgr rut_InitIptablesNat done
+[startup] cfgmgr rut_setupFixedHostServiceRulesForFilter
+key VOIP value sip
+
+Chain INPUT_FW_VOIP (0 references)
+UserAgentPort=5060 liuchi
+localPortMin=22456 localPortMax=22584 liuchi
+[startup] iptables-restore: [FWLEVEL] xtables-multi iptables-restore -n /tmp/iptablesV4_1842_6
+[Minging]remove /tmp/iptablesV4_1842_6
+[iptables-restore] restore /tmp/iptablesV4_1842_6(44 entries) took 0.144s, totalCmd took 1.621.
+[Minging]remove /tmp/iptablesV6_1842_2
+[iptables-restore-v6] restore /tmp/iptablesV6_1842_2(65 entries) took 0.228s, totalCmd took 1.849.
+[startup] cfgmgr rut_setupFixedHostServiceRulesForFilter done (non VFSP)
+DHCPDRV Entering Callback function!!!
+[Dec 31 19:01:03] ndk_radvd: version 1.6 started
+Opening file failed. fopen error:: No such file or directory
+sh: can't create /proc/tc3162/mtk_beacon_work_role: nonexistent directory
+[startup stage1_boot 14/91] <- cfgmgr cfg_bootHguLan [8077ms]
+[startup stage1_boot 15/91] -> cfgmgr cfg_bootDnsProxy
+[startup stage1_boot 15/91] <- cfgmgr cfg_bootDnsProxy [129ms]
+[startup stage1_boot 16/91] -> cfgmgr cfg_boot3rdAppMgnt
+[startup stage1_boot 16/91] <- cfgmgr cfg_boot3rdAppMgnt [12ms]
+[startup stage1_boot 17/91] -> cfgmgr cfg_bootWan
+cfg_bootWan WAN https port = 443
+
+dnsproxy is started with pid=2680
+>>>>>make_key 0x777aa000
+[nbus][nbus][2680: 0x777aa000][1969-12-31-19:01:04][wa][ndk_dnsproxy][_nbus_MainLoop:582]Main thread errno address:0x777aa46c
+[nbus][nbus][2680: 0x7703c4f0][1969-12-31-19:01:04][wa][ndk_dnsproxy][thread_entry:486]Child thread errno address:0x7703c95c
+dhcp_cond_flag: 0, dhcp_pool_iptv_count: 0
+RPRT wapp_sendWanInfoToWand opcode=1
+RPRT rut_addXCTCOMNameChange wanObj=0x7fd8c608
+RPRT rutLan_addDdnsInstance connType=ip
+RPRT rutWan_SetRemoteSftp isInternetWan=1 Obj=0x7fd8c608 newConn=1
+RPRT rts_WanIpConnObject exit currObj=(nil) newObj=0x7fd8c608 flag=0x0
+dhcp_cond_flag: 0, dhcp_pool_iptv_count: 0
+RPRT wapp_sendWanInfoToWand opcode=1
+RPRT rut_addXCTCOMNameChange wanObj=0x7fd8c608
+RPRT rutLan_addDdnsInstance connType=ip
+RPRT rutWan_SetRemoteSftp isInternetWan=1 Obj=0x7fd8c608 newConn=1
+RPRT rts_WanIpConnObject exit currObj=(nil) newObj=0x7fd8c608 flag=0x0
+dhcp_cond_flag: 0, dhcp_pool_iptv_count: 0
+RPRT wapp_sendWanInfoToWand opcode=1
+RPRT rut_addXCTCOMNameChange wanObj=0x7fd8c608
+RPRT rutLan_addDdnsInstance connType=ip
+RPRT rts_WanIpConnObject exit currObj=(nil) newObj=0x7fd8c608 flag=0x0
+[startup stage1_boot 17/91] <- cfgmgr cfg_bootWan [3576ms]
+[startup stage1_boot 18/91] -> cfgmgr cfg_bootIGMP
+igmpIntLanPortType begin!
+igmpIntLanPortType isSupportLan(1), lanPortNum(4)!
+igmpIsLanHguPortigmpdrv k_igmp_ioctl_set_port_type:613 Eth_1 port_type =1
+:igmpapi IgmpApiSetPortType:1734
+Set WIFI backhual ports type
+ ligmpbl hal_kernel_create_vlan_entry_id:2498 WDS_1 create entryId(4294967295) NOT SUPPORT!
+igmpbl hal_kernel_create_vlan_entry_id:2498 WDS_2 create entryId(4294967295) NOT SUPPORT!
+aigmpbl hal_kernel_create_vlan_entry_id:2498 Eth_1 create entryId(4294967295) NOT SUPPORT!
+nIndex(0), isHgigmpdrv k_igmp_ioctl_set_port_type:613 Eth_2 port_type =1
+uigmpapi IgmpApiSetPortType:1734
+Set WIFI backhual ports type
+igmpbl hal_kernel_create_vlan_entry_id:2498 Eth_2 create entryId(4294967295) NOT SUPPORT!
+Type(1)
+getSharedigmpdrv k_igmp_ioctl_set_port_type:613 Eth_3 port_type =1
+igmpapi IgmpApiSetPortType:1734
+Set WIFI backhual ports type
+igmpbl hal_kernel_create_vlan_entry_id:2498 Eth_3 create entryId(4294967295) NOT SUPPORT!
+Memory failed
+GM:haligmpdrv k_igmp_ioctl_set_port_type:613 Eth_4 port_type =1
+_igmpapi IgmpApiSetPortType:1734
+Set WIFI backhual ports type
+igmpbl hal_kernel_create_vlan_entry_id:2498 Eth_4 create entryId(4294967295) NOT SUPPORT!
+igmp_set_unigmpdrv k_igmp_ioctl_set_port_type:613 Wifi_1 port_type =1
+iigmpapi IgmpApiSetPortType:1734
+Set WIFI backhual ports type
+igmpbl hal_kernel_create_vlan_entry_id:2498 Wifi_1 create entryId(4294967295) NOT SUPPORT!
+_port_tyigmpdrv k_igmp_ioctl_set_port_type:613 Wifi_2 port_type =1
+pigmpapi IgmpApiSetPortType:1734
+Set WIFI backhual ports type
+igmpbl hal_kernel_create_vlan_entry_id:2498 Wifi_2 create entryId(4294967295) NOT SUPPORT!
+e uniporigmpdrv k_igmp_ioctl_set_port_type:613 Wifi_3 port_type =1
+igmpapi IgmpApiSetPortType:1734
+Set WIFI backhual ports type
+igmpbl hal_kernel_create_vlan_entry_id:2498 Wifi_3 create entryId(4294967295) NOT SUPPORT!
+t 1 typeigmpdrv k_igmp_ioctl_set_port_type:613 Wifi_4 port_type =1
+ igmpapi IgmpApiSetPortType:1734
+Set WIFI backhual ports type
+igmpbl hal_kernel_create_vlan_entry_id:2498 Wifi_4 create entryId(4294967295) NOT SUPPORT!
+1igmpInitLigmpdrv k_igmp_ioctl_set_port_type:613 Wifi_5 port_type =1
+aigmpapi IgmpApiSetPortType:1734
+Set WIFI backhual ports type
+igmpbl hal_kernel_create_vlan_entry_id:2498 Wifi_5 create entryId(4294967295) NOT SUPPORT!
+nPortTypigmpdrv k_igmp_ioctl_set_port_type:613 Wifi_6 port_type =1
+igmpapi IgmpApiSetPortType:1734
+Set WIFI backhual ports type
+eigmpbl hal_kernel_create_vlan_entry_id:2498 Wifi_6 create entryId(4294967295) NOT SUPPORT!
+: seigmpdrv k_igmp_ioctl_set_port_type:613 Wifi_7 port_type =1
+igmpapi IgmpApiSetPortType:1734
+Set WIFI backhual ports type
+tigmpbl hal_kernel_create_vlan_entry_id:2498 Wifi_7 create entryId(4294967295) NOT SUPPORT!
+ porigmpdrv k_igmp_ioctl_set_port_type:613 Wifi_8 port_type =1
+igmpapi IgmpApiSetPortType:1734
+Set WIFI backhual ports type
+tigmpbl hal_kernel_create_vlan_entry_id:2498 Wifi_8 create entryId(4294967295) NOT SUPPORT!
+Class(0), userPort(1), portType(1)
+igmpIsLanHguPort: lanIndex(1), isHguType(1)
+GM:hal_igmp_set_uni_port_type uniport 2 type 1igmpInitLanPortType: set portClass(0), userPort(2), portType(1)
+igmpIsLanHguPort: lanIndex(2), isHguType(1)
+GM:hal_igmp_set_uni_port_type uniport 3 type 1igmpInitLanPortType: set portClass(0), userPort(3), portType(1)
+igmpIsLanHguPort: lanIndex(3), isHguType(1)
+GM:hal_igmp_set_uni_port_type uniport 4 type 1igmpInitLanPortType: set portClass(0), userPort(4), portType(1)
+igmpInitWifiPortType begin
+GM:hal_igmp_set_uni_port_type uniport 1 type 1igmpInitWifiPort isQtnWifiFlag(0), user_port(1) port_domain(HGU)
+GM:hal_igmp_set_uni_port_type uniport 2 type 1igmpInitWifiPort isQtnWifiFlag(0), user_port(2) port_domain(HGU)
+GM:hal_igmp_set_uni_port_type uniport 3 type 1igmpInitWifiPort isQtnWifiFlag(0), user_port(3) port_domain(HGU)
+GM:hal_igmp_set_uni_port_type uniport 4 type 1igmpInitWifiPort isQtnWifiFlag(0), user_port(4) port_domain(HGU)
+GM:hal_igmp_set_uni_port_type uniport 5 type 1igmpInitWifiPort isQtnWifiFlag(0), user_port(5) port_domain(HGU)
+GM:hal_igmp_set_uni_port_type uniport 6 type 1igmpInitWifiPort isQtnWifiFlag(0), user_port(6) port_domain(HGU)
+GM:hal_igmp_set_uni_port_type uniport 7 type 1igmpInitWifiPort isQtnWifiFlag(0), user_port(7) port_domain(HGU)
+GM:hal_igmp_set_uni_port_type uniport 8 type 1igmpInitWifiPort isQtnWifiFlag(0), user_port(8) port_domain(HGU)
+rutIgmp_init()
+Get IGMP Config from tr069
+rutMld_startMldProxy
+igmpmap IgmpMapFilterConfig IPTV Filter mode changed from 5 to 3 , intf 0
+Load default tr069 igmpcfg done.
+sh: can't create /sys/devices/virtual/net/br0/bridge/multicast_router: Permission denied
+[startup stage1_boot 18/91] <- cfgmgr cfg_bootIGMP [529ms]
+[startup stage1_boot 20/91] -> cfgmgr cfg_bootParentControl
+sed: /var/spool/cron/crontabs/root: No such file or directory
+clean_crontab+141: sed -i -e '/\/sbin\/wifi/d' -e '/accesspolicy/d' -e '/profilepolicy/d' -e '/\/sbin\/reboot/d' /var/spool/cron/crontabs/root
+
+sed: /var/spool/cron/crontabs/ONTUSER: No such file or directory
+clean_crontab+141: sed -i -e '/\/sbin\/wifi/d' -e '/accesspolicy/d' -e '/profilepolicy/d' -e '/\/sbin\/reboot/d' /var/spool/cron/crontabs/ONTUSER
+
+dispatch+842: crond pid: 2732
+
+[startup stage1_boot 20/91] <- cfgmgr cfg_bootParentControl [384ms]
+[startup on_idle 21/91] -> cfgmgr cfg_bootLanPort
+phy_set_EthMode: pid=1842 ppid=1 phyid=0 speed=4 mode=1 status=1 ethmode=0x0
+phy_hal_set_mode: pid=1842 ppid=1 phyid=0 mode=0x0
+phy_set_EthMode: pid=1842 ppid=1 phyid=0 speed=3 mode=2 status=0 ethmode=0x1FF0A
+phy_hal_set_mode: pid=1842 ppid=1 phyid=0 mode=0x1FF0A
+phy_set_EthMode: pid=1842 ppid=1 phyid=1 speed=4 mode=3 status=0 ethmode=0x0
+phy_hal_set_mode: pid=1842 ppid=1 phyid=1 mode=0x0
+phy_set_EthMode: pid=1842 ppid=1 phyid=1 speed=3 mode=2 status=0 ethmode=0x1FF0A
+phy_hal_set_mode: pid=1842 ppid=1 phyid=1 mode=0x1FF0A
+phy_set_EthMode: pid=1842 ppid=1 phyid=2 speed=4 mode=3 status=0 ethmode=0x0
+phy_hal_set_mode: pid=1842 ppid=1 phyid=2 mode=0x0
+phy_set_EthMode: pid=1842 ppid=1 phyid=2 speed=3 mode=2 status=0 ethmode=0x1FF0A
+phy_hal_set_mode: pid=1842 ppid=1 phyid=2 mode=0x1FF0A
+phy_set_EthMode: pid=1842 ppid=1 phyid=3 speed=4 mode=3 status=0 ethmode=0x0
+phy_hal_set_mode: pid=1842 ppid=1 phyid=3 mode=0x0
+phy_set_EthMode: pid=1842 ppid=1 phyid=3 speed=3 mode=2 status=0 ethmode=0x1FF0A
+phy_hal_set_mode: pid=1842 ppid=1 phyid=3 mode=0x1FF0A
+[startup on_idle 21/91] <- cfgmgr cfg_bootLanPort [261ms]
+set InternetGatewayDevice.WANDevice.1.X_CT-COM_GponInterfaceConfig.RXPowerUpper=<-6> success!
+mkdir: can't create directory '/flash/lxc': File exists
+UplinkMgrCfg:
+        WorkMode:       0
+        DetectMethod:   0
+VFSPUplinkMgrTrack:
+        Interval:       5
+        DataBackupMode: 0
+        SwitchToMobileFlag:     0
+        MobileDisconnectIdleTime:       600
+        IsActiveLanHostAvailable_m:     0
+        ICMPQueryInterval:      4
+        Gateway:
+        DNSQueryInterval:       4
+        DNSQueryUrl:
+        DataWanToMobileDelayTime:       0
+        DataMobileToWanDelayTime:       0
+
+set InternetGatewayDevice.WANDevice.1.X_CT-COM_GponInterfaceConfig.RXPowerUpperDec=<0> success!
+>>>>>make_key 0x77b02000
+[1969/12/31 19:01:08:   smi_tr69.cpp: 443] INFO: "Register all OID Callback success by App: 'APP_2682_ContainerMgr', start loop"
+[1969/12/31 19:01:08:   smi_util.cpp:  29] INFO: "Create thread = 2001528048 successfully."
+[1969/12/31 19:01:08:   smi_tr69.cpp: 454] INFO: "Create cfgCallback thread successfully, threadID=2001528048"
+>>>>>make_key 0x77d33330
+set InternetGatewayDevice.WANDevice.1.X_CT-COM_GponInterfaceConfig.RXPowerLower=<-28> success!
+set InternetGatewayDevice.WANDevice.1.X_CT-COM_GponInterfaceConfig.RXPowerLowerDec=<-90> success!
+[nbus][nbus][2682: 0x77d33330][1969-12-31-19:01:08][wa][ContainerMgr][_nbus_MainLoop:582]Main thread errno address:0x77d337ac
+[nbus][nbus][2682: 0x76cce4f0][1969-12-31-19:01:08][wa][ContainerMgr][thread_entry:486]Child thread errno address:0x76cce96c
+[startup on_idle 22/91] -> cfgmgr cfg_bootCarrLock
+iptables: No chain/target/match by that name.
+iptables v1.4.16.3: Couldn't find target `LOCKCARRIER'
+
+Try `iptables -h' or 'iptables --help' for more information.
+iptables: No chain/target/match by that name.
+ip6tables: No chain/target/match by that name.
+ip6tables v1.4.16.3: Couldn't find target `LOCKCARRIER'
+
+Try `ip6tables -h' or 'ip6tables --help' for more information.
+Ethernet port eth0 from Up to Down
+phy_status 0, 0, 0, 0, 0
+ip6tables: No chain/target/match by that name.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+[startup on_idle 22/91] <- cfgmgr cfg_bootCarrLock [251ms]
+[startup on_idle 23/91] -> cfgmgr cfg_bootWlan
+Ethernet port eth0 from Down to Up
+phy_status 2, 0, 0, 0, 0
+be ready to create the interface:[ra0][ra0.v0][0].
+be ready to get the interface:[ra0.v0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: ra0.v0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+
+rut_initWLanBridge.......
+be ready to create the interface:[ra1][ra1.v0][0].
+be ready to get the interface:[ra1.v0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: ra1.v0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+
+rut_initWLanBridge.......
+be ready to create the interface:[ra2][ra2.v0][0].
+be ready to get the interface:[ra2.v0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: ra2.v0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+
+rut_initWLanBridge.......
+be ready to create the interface:[ra3][ra3.v0][0].
+be ready to get the interface:[ra3.v0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: ra3.v0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+
+rut_initWLanBridge.......
+be ready to create the interface:[ra4][ra4.v0][0].
+be ready to get the interface:[ra4.v0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: ra4.v0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+
+rut_initWLanBridge.......
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+be ready to create the interface:[rai0][rai0.v0][0].
+be ready to get the interface:[rai0.v0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: rai0.v0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+
+rut_initWLanBridge.......
+be ready to create the interface:[rai1][rai1.v0][0].
+be ready to get the interface:[rai1.v0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: rai1.v0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+
+rut_initWLanBridge.......
+be ready to create the interface:[rai2][rai2.v0][0].
+be ready to get the interface:[rai2.v0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: rai2.v0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+
+rut_initWLanBridge.......
+be ready to create the interface:[rai3][rai3.v0][0].
+be ready to get the interface:[rai3.v0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: rai3.v0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+
+rut_initWLanBridge.......
+be ready to create the interface:[rai4][rai4.v0][0].
+be ready to get the interface:[rai4.v0],wanNum:[0]'s macAddr.
+[MAC_ASSIGN]get_assigned_mac name: rai4.v0 is not wan conn
+[MAC_ASSIGN]new if, will assign mac by nk_vConfig.
+
+rut_initWLanBridge.......
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+Sorry, rule does not exist.
+
+[YDY] signal.dataInfo[0].Radio: 0
+
+[YDY] signal.dataInfo[0].AutoChannelEnable: 1
+
+[YDY] signal.dataInfo[0].PossibleChannels: 1,2,3,4,5,6,7,8,9,10,11,12,13;1,2,3,4,5,6,7,8,9,10,11,12,13
+
+[YDY] signal.dataInfo[0].ChannelWidth: 0
+
+[YDY] signal.dataInfo[0].OperatingChannelBandwidth: 20MHz
+
+[YDY] signal.dataInfo[1].Radio: 3
+
+[YDY] signal.dataInfo[1].AutoChannelEnable: 1
+
+[YDY] signal.dataInfo[1].PossibleChannels: 36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,132,136,140;36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,132,136;36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128
+
+[YDY] signal.dataInfo[1].ChannelWidth: 2
+
+[YDY] signal.dataInfo[1].OperatingChannelBandwidth: 80MHz
+
+[YDY] signal.cnt: 2
+sh: /sbin/wslmgr: not found
+[startup on_idle 23/91] <- cfgmgr cfg_bootWlan [15398ms]
+[get_region] Region Code: tr @ CTY tr
+ln: /configs/etc/Wireless/RT2860AP/SingleSKU.dat: File exists
+cp: can't stat '/usr/etc/SingleSKU/2G/7615_SingleSKU_BF_TR.dat': No such file or directory
+ln: /configs/etc/Wireless/RT2860AP/7615_SingleSKU_BF.dat: File exists
+ln: /configs/etc/Wireless/RT2860AP/SingleSKU_BF.dat: File exists
+ln: /configs/etc/Wireless/RT2860AP_AC/SingleSKU.dat: File exists
+ln: /configs/etc/Wireless/RT2860AP_AC/SingleSKU_BF.dat: File exists
+[startup on_idle 24/91] -> cfgmgr cfg_bootSystemMonitor
+[startup on_idle 24/91] <- cfgmgr cfg_bootSystemMonitor [0ms]
+
+Ubusd not running, run ubusd firstly !!
+
+Ubusd not running, run ubusd firstly !!
+radioprofile.AutoChannelSelect = 0
+[startup on_idle 25/91] -> cfgmgr cfg_bootSsh
+cp: can't stat '/configs/dropbear/dropbear_update/dropbear_rsa_host_key': No such file or directory
+[startup on_idle 25/91] <- cfgmgr cfg_bootSsh [126ms]
+killall: rtdot1xd: no process killed
+Starting Dropbear SSH server: killall: bndstrg2: no process killed
+dropbear.
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+/bin/sh: scan_initial: not found
+[startup on_idle 26/91] -> cfgmgr cfg_bootSetNumEntry
+killall: rtdot1xd_AC: no process killed
+killall: bndstrg2: no process killed
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+[startup on_idle 26/91] <- cfgmgr cfg_bootSetNumEntry [128ms]
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+OpRates (8BEB): Network is down
+Interface doesn't accept private ioctl...
+OpRates (8BEB): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+OpRates (8BEB): Network is down
+Interface doesn't accept private ioctl...
+OpRates (8BEB): Network is down
+
+ bssid = [BSSID_REDACTED]
+
+ bssid = [BSSID_REDACTED]
+
+ bssid = [BSSID_REDACTED]
+
+ bssid = [BSSID_REDACTED]
+
+ bssid = [BSSID_REDACTED]
+
+ bssid = [BSSID_REDACTED]
+
+ bssid = [BSSID_REDACTED]
+
+ bssid = [BSSID_REDACTED]
+
+ bssid = [BSSID_REDACTED]
+
+ bssid = [BSSID_REDACTED]
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+killall: bndstrg2: no process killed
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+killall: bndstrg2: no process killed
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+[startup on_idle 27/91] -> cfgmgr cfg_bootPowerManagement
+[startup on_idle 27/91] <- cfgmgr cfg_bootPowerManagement [1ms]
+[startup on_idle 28/91] -> cfgmgr cfg_bootLanLoopbackDet
+enter hal_lpd_init
+enter hal_lpd_set_port_info
+enter hal_lpd_set_port_info
+enter hal_lpd_set_port_info
+enter hal_lpd_set_port_info
+[startup on_idle 28/91] <- cfgmgr cfg_bootLanLoopbackDet [2ms]
+[startup on_idle 29/91] -> cfgmgr cfg_bootLTEMgr
+[startup on_idle 29/91] <- cfgmgr cfg_bootLTEMgr [1ms]
+[startup on_idle 30/91] -> cfgmgr cfg_bootLog
+stopping syslog klogd syslogd rsyslogd
+restarting syslog
+mkfifo: /tmp/event_messages: File exists
+create /logs/sec for sec_engine
+rsyslog start TZ ev PET+5
+Generating rsyslog.conf
+rsyslogd starting
+[startup on_idle 30/91] <- cfgmgr cfg_bootLog [268ms]
+rsyslogd: error: queue "main Q": queue.discardMark 98000 is set larger than queue.size [v8.2104.0 try [https://www.rsyslog.com/e/1000](https://www.rsyslog.com/e/1000) ]
+[startup on_idle 31/91] -> cfgmgr cfg_bootWanLanAccess
+[startup] iptables-restore: [IPFILTER] xtables-multi iptables-restore -n /tmp/iptablesV4_1842_7
+[Minging]remove /tmp/iptablesV4_1842_7
+[iptables-restore] restore /tmp/iptablesV4_1842_7(8 entries) took 0.80s, totalCmd took 2.621.
+[Minging]remove /tmp/iptablesV6_1842_3
+[iptables-restore-v6] restore /tmp/iptablesV6_1842_3(8 entries) took 0.134s, totalCmd took 2.755.
+[startup] iptables-restore: [LAN_ACCESS] xtables-multi iptables-restore -n /tmp/iptablesV4_1842_8
+[Minging]remove /tmp/iptablesV4_1842_8
+[iptables-restore] restore /tmp/iptablesV4_1842_8(8 entries) took 0.52s, totalCmd took 2.807.
+[Minging]remove /tmp/iptablesV6_1842_4
+[iptables-restore-v6] restore /tmp/iptablesV6_1842_4(8 entries) took 0.102s, totalCmd took 2.909.
+[startup on_idle 31/91] <- cfgmgr cfg_bootWanLanAccess [314ms]
+[startup on_idle 33/91] -> cfgmgr cfg_bootDCMgr
+[startup on_idle 33/91] <- cfgmgr cfg_bootDCMgr [0ms]
+[startup on_idle 34/91] -> cfgmgr cfg_bootArpWan
+[startup on_idle 34/91] <- cfgmgr cfg_bootArpWan [9ms]
+wanlived starting with pid 3296
+wand starting ... interval = 60
+net.ipv4.ping_group_range = 0 0
+addgroup: group 'appService' in use
+add new wan info 10101,interface=pon_881_0_1,ip=
+add new wan info 10201,interface=pon_1081_5_1,ip=
+chmod: /logs/selog_: No such file or directory
+chown: /logs/selog_: No such file or directory
+[startup on_idle 35/91] -> cfgmgr cfg_bootSched
+add new wan info 10301,interface=pon_981_0_1,ip=
+[startup on_idle 35/91] <- cfgmgr cfg_bootSched [162ms]
+>>>>>make_key 0x77f00320
+clean_crontab+141: sed -i -e '/\/sbin\/wifi/d' -e '/accesspolicy/d' -e '/profilepolicy/d' -e '/\/sbin\/reboot/d' /var/spool/cron/crontabs/root
+
+clean_crontab+141: sed -i -e '/\/sbin\/wifi/d' -e '/accesspolicy/d' -e '/profilepolicy/d' -e '/\/sbin\/reboot/d' /var/spool/cron/crontabs/ONTUSER
+
+dispatch+842: crond pid: 3339
+
+[startup on_idle 36/91] -> cfgmgr cfg_bootUrlfilter
+[startup on_idle 36/91] <- cfgmgr cfg_bootUrlfilter [86ms]
+[startup on_idle 37/91] -> cfgmgr cfg_bootMWband
+[startup on_idle 37/91] <- cfgmgr cfg_bootMWband [29ms]
+[startup on_idle 38/91] -> cfgmgr cfg_bootCTUPnP
+[startup on_idle 38/91] <- cfgmgr cfg_bootCTUPnP [1ms]
+[startup on_idle 39/91] -> cfgmgr cfg_bootMediaServe
+[startup on_idle 39/91] <- cfgmgr cfg_bootMediaServe [1ms]
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+[startup on_idle 40/91] -> cfgmgr cfg_bootStunnel
+[startup on_idle 40/91] <- cfgmgr cfg_bootStunnel [62ms]
+[startup on_idle 41/91] -> cfgmgr cfg_bootCopyCert
+[startup on_idle 41/91] <- cfgmgr cfg_bootCopyCert [0ms]
+[startup on_idle 42/91] -> cfgmgr cfg_bootUser
+ONTUSER
+ONTUSER
+[startup on_idle 42/91] <- cfgmgr cfg_bootUser [908ms]
+[startup on_idle 43/91] -> cfgmgr cfg_bootFtp
+killall: utelnetd: no process killed
+iptables: No chain/target/match by that name.
+ip6tables: No chain/target/match by that name.
+iptables: No chain/target/match by that name.
+ip6tables: No chain/target/match by that name.
+iptables: No chain/target/match by that name.
+ip6tables: No chain/target/match by that name.
+telnetd: starting
+  max_connection=8 port: 23; interface: any; login program: /bin/login
+killall: proftpd: no process killed
+[startup on_idle 43/91] <- cfgmgr cfg_bootFtp [601ms]
+[startup on_idle 44/91] -> cfgmgr cfg_bootNtp
+[startup on_idle 44/91] <- cfgmgr cfg_bootNtp [113ms]
+[startup on_idle 45/91] -> cfgmgr cfg_bootUsb
+[startup on_idle 45/91] <- cfgmgr cfg_bootUsb [0ms]
+[startup on_idle 46/91] -> cfgmgr cfg_bootstaticRoute
+[startup on_idle 46/91] <- cfgmgr cfg_bootstaticRoute [56ms]
+[startup on_idle 47/91] -> cfgmgr cfg_bootMiniOLTTest
+Function rts_MinioltTestObject() is called
+[startup on_idle 47/91] <- cfgmgr cfg_bootMiniOLTTest [1ms]
+[startup on_idle 48/91] -> cfgmgr cfg_bootVPN
+[startup on_idle 48/91] <- cfgmgr cfg_bootVPN [1ms]
+[startup on_idle 49/91] -> cfgmgr cfg_bootRfVideo
+[startup on_idle 49/91] <- cfgmgr cfg_bootRfVideo [1ms]
+[startup on_idle 50/91] -> cfgmgr cfg_PowerLed
+[startup on_idle 50/91] <- cfgmgr cfg_PowerLed [1ms]
+[startup on_idle 51/91] -> cfgmgr cfg_bootTunnel
+[startup on_idle 51/91] <- cfgmgr cfg_bootTunnel [11ms]
+[startup on_idle 52/91] -> cfgmgr cfg_bootAlg
+[startup on_idle 52/91] <- cfgmgr cfg_bootAlg [592ms]
+[startup on_idle 53/91] -> cfgmgr cfg_bootBDEMgr
+[startup on_idle 53/91] <- cfgmgr cfg_bootBDEMgr [40ms]
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Welcome...main() Success
+2
+0
+1
+3
+0
+1
+2
+3
+0
+1
+2
+3
+0
+1
+2
+2
+0
+1
+3
+0
+1
+2
+3
+0
+1
+2
+3
+0
+1
+2
+3
+0
+1
+2
+2
+0
+1
+2
+0
+1
+2
+0
+1
+2
+0
+1
+3
+0
+1
+2
+2
+0
+1
+4
+0
+1
+2
+3
+4
+0
+1
+2
+3
+4
+0
+1
+2
+3
+4
+0
+1
+2
+3
+4
+0
+1
+2
+3
+4
+0
+1
+2
+3
+4
+0
+1
+2
+3
+5
+0
+1
+2
+3
+4
+6
+0
+1
+2
+3
+4
+5
+4
+0
+1
+2
+3
+4
+0
+1
+2
+3
+6
+0
+1
+2
+3
+4
+5
+6
+0
+1
+2
+3
+4
+5
+6
+0
+1
+2
+3
+4
+5
+6
+0
+1
+2
+3
+4
+5
+lan object depth 2 instance id :1
+lan object depth 2 instance id :2
+lan object depth 2 instance id :3
+lan object depth 2 instance id :4
+[startup on_idle 54/91] -> cfgmgr cfg_diagnostic
+killall: udpEchod: no process killed
+[startup on_idle 54/91] <- cfgmgr cfg_diagnostic [252ms]
+[startup on_idle 55/91] -> cfgmgr cfg_tracediag
+[startup on_idle 55/91] <- cfgmgr cfg_tracediag [12ms]
+[startup on_idle 56/91] -> cfgmgr cfg_auto_commit
+[startup on_idle 56/91] <- cfgmgr cfg_auto_commit [0ms]
+
+prepare to reset boot_fail_num
+
+reset boot_fail_num = 0 done
+commit =[1]
+active =[1]
+next_active =[1]
+image0_is_valid =[0]
+image1_is_valid =[1]
+boot_fail_num =[0]
+image0_version =3FE49226IJKI11
+image1_version =3FE49226IJJL04
+serial_is_disable=[0]
+boot_version=Bootbase1.1-Jul-05-2022--19:53:19
+[startup on_idle 57/91] -> cfgmgr cfg_ippingdiag
+[startup on_idle 57/91] <- cfgmgr cfg_ippingdiag [12ms]
+[startup on_idle 58/91] -> cfgmgr cfg_bootSecurity
+[startup on_idle 58/91] <- cfgmgr cfg_bootSecurity [139ms]
+[startup on_idle 59/91] -> cfgmgr cfg_bootParentalCtl
+[startup on_idle 59/91] <- cfgmgr cfg_bootParentalCtl [0ms]
+[startup on_idle 60/91] -> cfgmgr cfg_bootParentalMacFilter
+[startup on_idle 60/91] <- cfgmgr cfg_bootParentalMacFilter [1ms]
+[startup on_idle 61/91] -> cfgmgr cfg_bootXptablesRule
+[startup] cfgmgr insertModuleInfo
+[startup] cfgmgr insertModuleInfo done
+[startup] cfgmgr rut_setupDropAckRule
+[startup] iptables-restore: [DROP_ACK] xtables-multi iptables-restore -n /tmp/iptablesV4_1842_9
+[Minging]remove /tmp/iptablesV4_1842_9
+set obc limitation successful[iptables-restore] restore /tmp/iptablesV4_1842_9(20 entries) took 0.53s, totalCmd took 3.140.
+[startup] cfgmgr rut_setupDropAckRule done
+[startup] cfgmgr rut_setupDropBogonIPv6AddrRule
+[startup] cfgmgr rut_setupDropBogonIPv6AddrRule done
+ip6tables: No chain/target/match by that name.
+[startup] cfgmgr rutIpt_initIpFilterOutChain
+[startup] iptables-restore: [IP_FILTER] xtables-multi iptables-restore -n /tmp/iptablesV4_1842_10
+[Minging]remove /tmp/iptablesV4_1842_10
+[iptables-restore] restore /tmp/iptablesV4_1842_10(25 entries) took 0.50s, totalCmd took 3.697.
+[startup] cfgmgr rutIpt_initIpFilterOutChain done
+[startup on_idle 61/91] <- cfgmgr cfg_bootXptablesRule [704ms]
+[startup on_idle 62/91] -> cfgmgr cfg_bootObuspa
+[startup on_idle 62/91] <- cfgmgr cfg_bootObuspa [3ms]
+[startup on_idle 63/91] -> cfgmgr cfg_bootMeshCtl
+iptables: Chain already exists.
+iptables: Chain already exists.
+Chain FORWARD_OPENGUESTS already exists.
+sh: /usr/exe/whw/bin/backhaul_selecter.sh: not found
+[startup on_idle 63/91] <- cfgmgr cfg_bootMeshCtl [183ms]
+[startup on_idle 64/91] -> cfgmgr cfg_bootUPnPCtrlPt
+[startup on_idle 64/91] <- cfgmgr cfg_bootUPnPCtrlPt [173ms]
+[startup on_idle 65/91] -> cfgmgr cfg_bootP2P
+[startup on_idle 65/91] <- cfgmgr cfg_bootP2P [0ms]
+[startup on_idle 66/91] -> cfgmgr cfg_bootTransceiver
+[startup on_idle 66/91] <- cfgmgr cfg_bootTransceiver [1ms]
+[startup on_idle 67/91] -> cfgmgr cfg_bootTempeSensor
+[startup on_idle 67/91] <- cfgmgr cfg_bootTempeSensor [1ms]
+[startup on_idle 68/91] -> cfgmgr cfg_WiFiUSBPwrMngt
+[startup on_idle 68/91] <- cfgmgr cfg_WiFiUSBPwrMngt [21ms]
+[startup on_idle 69/91] -> cfgmgr cfg_bootxmpp
+[startup on_idle 69/91] <- cfgmgr cfg_bootxmpp [3ms]
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+[startup on_idle 70/91] -> cfgmgr cfg_bootNSLookuUpDiagState
+[startup on_idle 70/91] <- cfgmgr cfg_bootNSLookuUpDiagState [41ms]
+[startup on_idle 71/91] -> cfgmgr cfg_bootForMiddleware
+sh: source: line 1: can't open '/usr/exe/whw/bin/startwhw.sh'
+mv: can't rename '/configs/udhcpd.leases2.bak': No such file or directory
+run ubusd
+[startup on_idle 71/91] <- cfgmgr cfg_bootForMiddleware [467ms]
+pcd: Starting process /usr/bin/run_nva.sh (Rule EASYMESH_NVA).
+pcd: Starting process /usr/bin/ecd (Rule EASYMESH_ECD).
+pcd: Rule EASYMESH_ECD: Success (Process /usr/bin/ecd (3691)).
+pcd: Rule EASYMESH_NVA: Success (Process /usr/bin/run_nva.sh (3690)).
+[startup on_idle 72/91] -> cfgmgr cfg_bootSwmgnt
+[startup on_idle 72/91] <- cfgmgr cfg_bootSwmgnt [1ms]
+run nwhed...
+[startup on_idle 73/91] -> cfgmgr cfg_bootBoengAgent
+[startup on_idle 73/91] <- cfgmgr cfg_bootBoengAgent [66ms]
+NWHED is starting ...
+[startup on_idle 74/91] -> cfgmgr cfg_bootWolan
+[startup on_idle 74/91] <- cfgmgr cfg_bootWolan [2ms]
+Ussa is starting ...
+[startup on_idle 75/91] -> cfgmgr cfg_bootOtaSwAgent
+[startup on_idle 75/91] <- cfgmgr cfg_bootOtaSwAgent [1ms]
+ra0 ra1 ra2 ra3 ra4 apcli0 rai0 rai1 rai2 rai3 rai4 apclii0
+[startup on_idle 76/91] -> cfgmgr cfg_bootHostInfo
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+lhInputParametersCheck, 2.4g ifname[ra0] 5g ifname[rai0]
+Creating preload dispatch table
+Adding preload dispatch entry for /1/version
+lanhostd called ulimit_init_api:
+        max user limits is 0.
+lanhostd is running, debug level: 2, arp interval: 5, expire: 0 led_mode=0, ipv6:1
+[startup on_idle 76/91] <- cfgmgr cfg_bootHostInfo [423ms]
+Adding preload dispatch entry for /1/topology
+Adding preload dispatch entry for /debug/context
+Adding preload dispatch entry for /1/log-config
+Adding preload dispatch entry for /1/log-level
+Adding preload dispatch entry for /1/log-path
+Adding preload dispatch entry for /debug/nvamgmt
+Adding preload dispatch entry for /debug/map-cfg
+Adding preload dispatch entry for /debug/ch_scan_policy
+Adding preload dispatch entry for /debug/unassoc-metrics
+Adding preload dispatch entry for /debug/unassoc-metrics
+Adding preload dispatch entry for /debug/ap_metrics_data
+Adding preload dispatch entry for /debug/ap_metrics_query
+Adding preload dispatch entry for /debug/graph
+Adding preload dispatch entry for /debug/port_state
+Adding preload dispatch entry for /debug/fronthaul-management
+Adding preload dispatch entry for /debug/fronthaul-management
+Adding preload dispatch entry for /debug/configdb
+Adding preload dispatch entry for /debug/configdb
+Adding preload dispatch entry for /debug/steering
+Adding preload dispatch entry for /debug/global_steer_state
+Adding preload dispatch entry for /debug/single_ap_steer_state
+Adding preload dispatch entry for /debug/backoff_state
+Adding preload dispatch entry for /debug/free_roaming_state
+Adding preload dispatch entry for /debug/rssi_threshold_dbm
+Adding preload dispatch entry for /debug/multi_ap_steer_state
+Adding preload dispatch entry for /debug/roaming_margin
+Adding preload dispatch entry for /debug/idle_steer_state
+Adding preload dispatch entry for /debug/idle_threshold
+Adding preload dispatch entry for /debug/btm_disassoc_timer
+Adding preload dispatch entry for /debug/free_roaming_time
+Adding preload dispatch entry for /debug/steer_sys_reset
+Adding preload dispatch entry for /debug/free_roaming_threshold
+Adding preload dispatch entry for /debug/ping_pong
+Adding preload dispatch entry for /debug/ping_pong_offset_cal
+Adding preload dispatch entry for /debug/bsteer_decision_window
+Adding preload dispatch entry for /debug/bsteer_decision_chance
+Adding preload dispatch entry for /debug/roaming_back_check
+Adding preload dispatch entry for /debug/min_safe_rssi_2g
+Adding preload dispatch entry for /debug/ping_pong_check_5g
+Adding preload dispatch entry for /debug/ping_pong_check_2g
+Adding preload dispatch entry for /debug/nva_steering
+Adding preload dispatch entry for /debug/steering_cat
+Adding preload dispatch entry for /debug/msteer_5g_rssi
+Adding preload dispatch entry for /debug/rrm_en
+Adding preload dispatch entry for /debug/cac_data
+Adding preload dispatch entry for /debug/backhaul-steer-enable
+Adding preload dispatch entry for /debug/backhaul-steer-enable
+Adding preload dispatch entry for /debug/backhaul-steer
+Adding preload dispatch entry for /debug/backhaul-steer
+Adding preload dispatch entry for /debug/current-op-channel
+Adding preload dispatch entry for /debug/aps
+Adding preload dispatch entry for /debug/ap_remove
+Adding preload dispatch entry for /debug/ch_scan_request
+Adding preload dispatch entry for /debug/ch_scan_report
+Adding preload dispatch entry for /debug/cac_termination
+Adding preload dispatch entry for /debug/cac_request
+Adding preload dispatch entry for /1/aps/*/*/*/*/*/*/*/*
+Adding preload dispatch entry for /debug/ap_capabilities
+Adding preload dispatch entry for /1/admin-blacklist
+Adding preload dispatch entry for /1/admin-blacklist
+Sorry, rule does not exist.
+5g wifi MAC address = [MAC_REDACTED]
+Sorry, rule does not exist.
+bridge ip: 192.168.1.254/netmask=ffffff, hw_addr: [MAC_REDACTED]
+Reading ARP table
+read_arp_table Read one active device on br0 192.168.1.64 br0
+, host=, type=Ethernet, mac=[CLIENT_MAC_REDACTED]UA isOnline=1, ipaddr=192.168.1.64,ip6local=, ip6glo1=, ip6glo2=, mac=[CLIENT_MAC_REDACTED], addrso=, hostname=Unknown_[CLIENT_MAC_REDACTED], lease=86400, ifty=3, isLan=1
+HA mac=[CLIENT_MAC_REDACTED],ipaddr=192.168.1.64,ip6local=, ip6glo1=, ip6glo2=, addrso=2, hostname=Unknown_[CLIENT_MAC_REDACTED], lease=86400, ifty=3, friendlyName=
+>>>>>make_key 0x77b18000
+Sorry, rule does not exist.
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+[startup on_idle 77/91] -> cfgmgr cfg_bootXlink
+[startup on_idle 77/91] <- cfgmgr cfg_bootXlink [1ms]
+[startup on_idle 78/91] -> cfgmgr cfg_bootUploadLogs
+Function stl_LogServerObject() is called
+[startup on_idle 78/91] <- cfgmgr cfg_bootUploadLogs [19ms]
+[startup on_idle 79/91] -> cfgmgr cfg_bootBufferBloatEffectFlag
+[startup on_idle 79/91] <- cfgmgr cfg_bootBufferBloatEffectFlag [3ms]
+acquire connection(0x7833b518)(0x78334b08)
+[startup on_idle 80/91] -> cfgmgr cfg_bootFwAgent
+[startup on_idle 80/91] <- cfgmgr cfg_bootFwAgent [0ms]
+acquire connection(0x80f160)(0x80f170)
+[startup on_idle 81/91] -> cfgmgr cfg_bootSrmf
+[startup on_idle 81/91] <- cfgmgr cfg_bootSrmf [0ms]
+addgroup: group 'appService' in use
+chmod: /logs/selog_: No such file or directory
+chown: /logs/selog_: No such file or directory
+[startup on_idle 82/91] -> cfgmgr cfg_bootSpeedTest
+[startup on_idle 82/91] <- cfgmgr cfg_bootSpeedTest [1ms]
+>>>>>make_key 0x72af44f0
+[startup on_idle 83/91] -> cfgmgr cfg_bootWebRedirect
+Function rutIpt_portalLoidWeb() is called
+[startup on_idle 83/91] <- cfgmgr cfg_bootWebRedirect [3ms]
+[startup on_idle 84/91] -> cfgmgr cfg_bootNWCC
+Starting Process Control Daemon v1.1.6
+Copyright (C) 2010 Texas Instruments Incorporated
+Copyright (C) 2011 PCD Project - [http://www.rt-embedded.com/pcd](http://www.rt-embedded.com/pcd)
+pcd: Loaded 8 rules.
+ipc: Error: Second instance already running.
+pcd: Error: Failed to start IPC.
+radio_id[0]:is_radio_freq_unsupported_by_ctrl == 0
+radio_id[1]:is_radio_freq_unsupported_by_ctrl == 0
+pcd: Starting process /usr/bin/ha_board (Rule NWCC_HABOARD).
+sh: root: unknown operand
+[startup on_idle 84/91] <- cfgmgr cfg_bootNWCC [342ms]
+rm: can't remove '/tmp/beacon_is_online': No such file or directory
+pcd: Rule NWCC_HABOARD: Success (Process /usr/bin/ha_board (4013)).
+cp: can't stat '/configs/easymesh/nva_bh_config.bak': No such file or directory
+rm: can't remove '/configs/easymesh/nva_bh_config': No such file or directory
+onboarding minder run!
+>>>>>make_key 0x726894f0
+/usr/bin/onboarding_init.sh: .: line 7: can't open '/lib/functions.sh'
+brctl delif br0 apclii0
+device apclii0 is not a slave of br0
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+[startup on_idle 85/91] -> cfgmgr cfg_bootRateLimit
+[startup on_idle 85/91] <- cfgmgr cfg_bootRateLimit [0ms]
+sh: cfgcli: Permission denied
+[startup on_idle 86/91] -> cfgmgr cfg_bootPortalChangePassword
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+acquire connection(0x77819150)(0x77819ad8)
+********************************************************************************
+Version Info:
+             Module Name        : ussa
+             Version            : 2.4.5
+nwa_notifyWlanChange nokia.nwfa.ussa.notifyWlanChange success
+Action Time:0.000000 ms
+================================================================================
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+killall: nwsl: no process killed
+sh: cfgcli: Permission denied
+pcd: Starting process /usr/bin/fonendoscope (Rule NWCC_FONENDOSCOPE).
+pcd: Starting process /usr/bin/ddm (Rule NWCC_DDM).
+pcd: Rule NWCC_DDM: Success (Process /usr/bin/ddm (4129)).
+pcd: Rule NWCC_FONENDOSCOPE: Success (Process /usr/bin/fonendoscope (4128)).
+pcd: Starting process /sbin/rpcd (Rule NWCC_RPCD).
+pcd: Starting process /usr/exe/HaInit.sh (Rule NWCC_HAINIT).
+pcd: Rule NWCC_HAINIT: Success (Process /usr/exe/HaInit.sh (4134)).
+pcd: Rule NWCC_RPCD: Success (Process /sbin/rpcd (4133)).
+[main](79):smart_link: work mode = 3
+DDM_MAIN
+initDdmDefaultConfig    52
+initDdmDefaultConfig    58
+initDdmDefaultConfig    60
+UA isOnline=1, ipaddr=192.168.1.64,ip6local=, ip6glo1=, ip6glo2=, mac=[CLIENT_MAC_REDACTED], addrso=, hostname=[HOSTNAME_REDACTED], lease=86400, ifty=3, isLan=1
+HA mac=[CLIENT_MAC_REDACTED],ipaddr=192.168.1.64,ip6local=, ip6glo1=, ip6glo2=, addrso=0, hostname=[HOSTNAME_REDACTED], lease=86400, ifty=3, friendlyName=
+get labelpwd invalid data
+check_partition_space_warning_by_name : configs available space 1832KB less than 2048KB
+MTK Platform Partition Space Warning: configs partition available space warning
+[startup on_idle 86/91] <- cfgmgr cfg_bootPortalChangePassword [6757ms]
+acquire connection(0x796170)(0x796ad8)
+Change file ownership to appService
+initDdmDefaultConfig    136
+initDdmDefaultConfig    143
+initDdmDefaultConfig    145
+initDdmDefaultConfig    147
+initDdmDefaultConfig    149
+initDdmDefaultConfig    159
+initDdmDefaultConfig    168
+initDdmDefaultConfig    170
+initDdmDefaultConfig    172
+initDdmDefaultConfig    174
+initDdmDefaultConfig    177
+initDdmDefaultConfig    179
+chown: /tmp/ha_init_script_hit.txt: No such file or directory
+initDdmDefaultConfig exited [initDdmDefaultConfig]
+entered readconfig [readconfig]
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+Interface doesn't accept private ioctl...
+set (8BE2): Network is down
+[main](97):smart_link: optopt +>>>>>make_key 0x7786f000
+[startup on_idle 87/91] -> cfgmgr cfg_bootBatchUpgrade
+sem has existed
+Rx bytes is 0
+[startup on_idle 87/91] <- cfgmgr cfg_bootBatchUpgrade [13ms]
+Tunnel Manager started..!
+[startup on_idle 88/91] -> cfgmgr cfg_bootPluginMgnt
+[startup on_idle 88/91] <- cfgmgr cfg_bootPluginMgnt [10ms]
+Start a new thread
+Start a new thread success! tid=1996805360
+[1969/12/31 19:02:15:   smi_tr69.cpp: 443] INFO: "Register all OID Callback success by App: 'APP_4220_PluginMgr', start loop"
+[1969/12/31 19:02:15:   smi_util.cpp:  29] INFO: "Create thread = 1988416752 successfully."
+[1969/12/31 19:02:15:   smi_tr69.cpp: 454] INFO: "Create cfgCallback thread successfully, threadID=1988416752"
+>>>>>make_key 0x7797e000
+[nbus][nbus][4220: 0x7797e000][1969-12-31-19:02:16][wa][PluginMgr][_nbus_MainLoop:582]Main thread errno address:0x7797e47c
+[nbus][nbus][4220: 0x7604d4f0][1969-12-31-19:02:16][wa][PluginMgr][thread_entry:486]Child thread errno address:0x7604d96c
+[startup on_idle 89/91] -> cfgmgr cfg_bootTr069
+[startup on_idle 89/91] <- cfgmgr cfg_bootTr069 [0ms]
+pid = 4224
+pid = 0
+chmod: /tmp/.meshGwInfo.txt: No such file or directory
+[startup on_idle 90/91] -> cfgmgr cfg_bootWanIpAccess
+[startup on_idle 90/91] <- cfgmgr cfg_bootWanIpAccess [273ms]
+DDM_NAL
+DDM INIT1
+DDM_INIT
+Establishing handler for signal 34
+killall: dhcpsnoop: no process killed
+DDM_QUEUE
+DDM_THREADS
+ddm_statusHandler started
+Started ddm_dbus_server()
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+>>>>>make_key 0x76e6e4f0
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+addgroup: group 'appService' in use
+chmod: /logs/selog_: No such file or directory
+chown: /logs/selog_: No such file or directory
+MTK4.0 no need Daemon init watchdog,APP_BSP have done.
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+addgroup: group 'appService' in use
+chmod: /logs/selog_: No such file or directory
+chown: /logs/selog_: No such file or directory
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+cfgcli -t finished in 54727ms
+acquire connection(0x1edf940)(0x1edfad8)
+>>>>>make_key 0x773dc000
+nal_getWlanCfgInfoForAI: wlanCfgInfo->data[0].Radio: 0
+nal_getWlanCfgInfoForAI: wlanCfgInfo->data[0].AutoChannelEnable: 1, 1
+nal_getWlanCfgInfoForAI: wlanCfgInfo->data[0].PossibleChannels: [1,2,3,4,5,6,7,8,9,10,11,12,13;1,2,3,4,5,6,7,8,9,10,11,12,13], [1,2,3,4,5,6,7,8,9,10,11,12,13;1,2,3,4,5,6,7,8,9,10,11,12,13]
+nal_getWlanCfgInfoForAI: wlanCfgInfo->data[0].ChannelWidth: 0, 0
+nal_getWlanCfgInfoForAI: wlanCfgInfo->data[0].OperatingChannelBandwidth: 20MHz, 20MHz
+nal_getWlanCfgInfoForAI: wlanCfgInfo->data[1].Radio: 3
+nal_getWlanCfgInfoForAI: wlanCfgInfo->data[1].AutoChannelEnable: 1, 1
+nal_getWlanCfgInfoForAI: wlanCfgInfo->data[1].PossibleChannels: 36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,132,136,140;36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,132,136;36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128, 36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,132,136,140;36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,132,136;36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128
+nal_getWlanCfgInfoForAI: wlanCfgInfo->data[1].ChannelWidth: 2, 2
+nal_getWlanCfgInfoForAI: wlanCfgInfo->data[1].OperatingChannelBandwidth: 80MHz, 80MHz
+rm: can't remove '/tmp/zero_waiting': No such file or directory
+acquire connection(0x8c8a40)(0x8cb2f0)
+>>>>>make_key 0x77f16000
+>>>>>make_key 0x772f9000
+Wifi Info query received by cs manager...!!
+killall: websocket: no process killed
+killall: websocket: no process killed
+Server:                 Started
+Port:                   8099
+Socket:                 Initialized
+Reuse Port 8099:        Enabled
+Ip Address:             192.168.1.254
+Binding:                Success
+Listen:                 Success
+
+Server is now waiting for clients to connect ...
+
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+addgroup: group 'appService' in use
+chmod: /logs/selog_: No such file or directory
+chown: /logs/selog_: No such file or directory
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+raise alarm for pon_881_0_1
+raise alarm for pon_1081_5_1
+raise alarm for pon_981_0_1
+[12-31 19:03:38][OMCI]OMCI app Wan_Alarm connection_Id 1 alarmtype 0 status 0
+[12-31 19:03:38][OMCI]OMCI app Wan_Alarm connection_Id 1 alarmtype 1 status 1
+state == OMCI_ALM_ACTIVE
+alarm_bit_mask=0x80
+[12-31 19:03:38][OMCI]OMCI app Wan_Alarm connection_Id 2 alarmtype 0 status 0
+[12-31 19:03:38][OMCI]OMCI app Wan_Alarm connection_Id 2 alarmtype 1 status 1
+[12-31 19:03:38][OMCI]OMCI app Wan_Alarm connection_Id 3 alarmtype 0 status 0
+[12-31 19:03:38][OMCI]OMCI app Wan_Alarm connection_Id 3 alarmtype 1 status 1
+state == OMCI_ALM_INACTIVE
+alarm_bit_mask=0x40
+state == OMCI_ALM_ACTIVE
+alarm_bit_mask=0x20
+state == OMCI_ALM_INACTIVE
+alarm_bit_mask=0x10
+state == OMCI_ALM_ACTIVE
+alarm_bit_mask=0x8
+state == OMCI_ALM_INACTIVE
+alarm_bit_mask=0x4
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+addgroup: group 'appService' in use
+chmod: /logs/selog_: No such file or directory
+chown: /logs/selog_: No such file or directory
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+check_partition_space_warning_by_name : configs available space 1824KB less than 2048KB
+MTK Platform Partition Space Warning: configs partition available space warning
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Root Node IP[192.168.1.254]
+chmod: /tmp/.meshinfo: No such file or directory
+[Starting apps] Role [2]
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+check_partition_space_warning_by_name : configs available space 1824KB less than 2048KB
+MTK Platform Partition Space Warning: configs partition available space warning
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+/sbin/cfgmgr
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+check_partition_space_warning_by_name : configs available space 1824KB less than 2048KB
+MTK Platform Partition Space Warning: configs partition available space warning
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+check_partition_space_warning_by_name : configs available space 1824KB less than 2048KB
+MTK Platform Partition Space Warning: configs partition available space warning
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down
+Interface doesn't accept private ioctl...
+ar9_show (8BF5): Network is down

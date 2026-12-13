@@ -1,0 +1,51 @@
+NOKIA G-2426G-A — FLASH / MTD LAYOUT
+
+Decompressed dump size: 0x20000000 bytes (512 MiB)
+NAND eraseblock size: 0x40000 bytes (256 KiB), inferred from UBI header alignment.
+UBI VID header and data offsets: 0x1000 and 0x2000, relative to the eraseblock start.
+Kernel log in the dump: mtd_info size = 0x00001c000000 (448 MiB).
+The same log records MTK_FLASH_LAYOUT_VERSION=31 and current active = 1.
+
+All offsets are relative to the start of the decompressed dump. End offsets
+are exclusive. The table lists physical ranges observed or inferred from the
+dump. Runtime MTD device numbers could not be verified. The extfs copies and
+record blocks beyond the MTD boundary are shown as separate physical ranges.
+
+START       END         SIZE        PARTITION / REGION        EVIDENCE
+0x00000000  0x00040000  0x00040000  bootloader                Boot code present. End inferred at one eraseblock.
+0x00040000  0x00080000  0x00040000  romfile (?)               All bytes are 0xFF. Name and range inferred from kernel partition names and the next HDR2 header.
+0x00080000  0x02A00000  0x02980000  tclinux                   HDR2 / 3FE49226IJKI11. Slot end inferred from the next HDR2 header.
+0x02A00000  0x05380000  0x02980000  tclinux_slave             HDR2 / 3FE49226IJJL04. Slot end inferred from the start of the next UBI region.
+0x05380000  0x05B80000  0x00800000  configfs                  UBI volume configs. EC image_seq 0x1059AEE9.
+0x05B80000  0x06780000  0x00C00000  logfs                     UBI volume logs. EC image_seq 0x5D609383.
+0x06780000  0x06A80000  0x00300000  extfs (primary copy)      extfs signature and RI marker present.
+0x06A80000  0x06D80000  0x00300000  extfs (backup copy)       extfs signature and RI marker present. Starts 0x300000 bytes after the primary copy.
+0x06D80000  0x06EC0000  0x00140000  hardware / board data     First block contains the AA55 signature and a hardware label. MTD subpartition boundaries are uncertain.
+0x06EC0000  0x1C000000  0x15140000  UBI datas                 EC image_seq 0x1347CDD7. The physical MTD partition name could not be verified.
+0x1C000000  0x1D740000  0x01740000  beyond the MTD boundary   All bytes are 0xFF.
+0x1D740000  0x1D780000  0x00040000  RAWB record area          Eraseblock containing the RAWB signature.
+0x1D780000  0x1FFC0000  0x02840000  beyond the MTD boundary   All bytes are 0xFF.
+0x1FFC0000  0x20000000  0x00040000  BMT record area           Final eraseblock, containing the BMT signature.
+
+FIRMWARE SLOT INTERNAL STRUCTURE
+
+SLOT            HDR2        LZMA KERNEL  SQUASHFS    SQUASHFS SIZE (bytes)
+tclinux         0x00080000  0x00080118   0x0049C193  0x01834D00
+tclinux_slave   0x02A00000  0x02A00118   0x02E1B9C0  0x018078E6
+
+Both LZMA kernel images were decompressed. Kernel strings include tclinux,
+tclinux_slave, bootloader, romfile, configfs, logfs, extfs, bosa, flag, flagback,
+reservearea, and image_oflt. Individual physical boundaries for bosa, flag,
+flagback, reservearea, and image_oflt could not be verified. The kernel's default
+tclinux layout specifies 25 MiB, whereas the slot ranges observed in the dump
+span 41.5 MiB each.
+
+UBI VOLUME TABLE (each volume appears in two table copies)
+
+VOLUME     VOLUME ID   RESERVED LEBS   TABLE COPY OFFSETS
+configs    0           27              0x05580000, 0x05680000
+logs       0           42              0x05DC0000, 0x05E00000
+datas      0           1345            0x0EF00000, 0x0EF40000
+
+LEB counts indicate the logical eraseblocks reserved for each UBI volume.
+The MTD partition sizes above describe physical ranges.
