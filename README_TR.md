@@ -478,7 +478,8 @@ uid=0(root) gid=0(root) groups=0(root),10(wheel)
 Yeniden başlatmaya kadar geçerlidir
 
 Kalıcı çözüm, OperatorID değerini 0000 veya 9999 olarak ayarlamaktır. Ancak, bu durumda RI bölümü kilidi açık kalır; güvenlik gerekçesiyle, günlük kullanımda TRCL veya ALCL modunda tutulması önerilir. Alternatif olarak, tüm OperatorID değerlerinde ONTUSER kullanabilmek için aygıt yazılımını (firmware) JKI11 sürümünün altına düşürebilirsiniz.
-> Not: 0000 ve 9999 OperatorID değerlerinde, web hesabı kullanıcısı "superadmin"dir ve parola cihaza özeldir. Web arayüzüne giriş yapamıyorsanız, 192.168.1.1:2323 adresine telnet ile bağlanın; "ONTUSER" kullanıcı adı ve "SUGAR2A041" parolasıyla giriş yapın. "ritool set OperatorID TRCL" komutunu girin ve ardından RESET düğmesini 15 saniye basılı tutarak cihazı fabrika ayarlarına döndürün. Bunun ardındaki parola algoritmasını araştıracağım.
+
+Not: OperatorID 0000 ve 9999'da, web hesabı kullanıcı adı `superadmin` ve şifre `12345`'tir.
 
 #### Firmware sürümünü düşürme (Downgrade)
 
