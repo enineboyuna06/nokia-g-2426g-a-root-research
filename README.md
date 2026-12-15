@@ -478,7 +478,8 @@ uid=0(root) gid=0(root) groups=0(root),10(wheel)
 Stays until restart
 
 The permanent solution is setting the OperatorID to 0000 or 9999. However, RI partition stays unlocked and for security purposes it is recommended to be on TRCL or ALCL for daily use. Or you can downgrade the firmware below JKI11 to use ONTUSER on all OperatorID's.
-> Note: On OperatorID 0000 and 9999, web account user is superadmin and password is unique to device. If you can't login to web UI, telnet 192.168.1.1:2323, login with ONTUSER and SUGAR2A041. Write ritool set OperatorID TRCL and factory reset with holding the RESET butoon for 15 seconds. I will research the password algorithm behind it.
+
+Note: On OperatorID 0000 and 9999, web account user is `superadmin` and password is `12345`.
 
 #### Downgrading Firmware
 
