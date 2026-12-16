@@ -55,10 +55,10 @@ Flash çipin dökümünü almak için WSON8 POGO pin adaptörü almak ve CH341A 
 ### Var olduğu bilinen firmware sürümleri:
 ```
 3FE49226HJHK66 (2020)
-3FE49226IJJI87 (around 2021)
-3FE49226IJJJ09 (28 June 2022)
-3FE49226IJJL04 (12 December 2022)
-3FE49226IJKI11 (30 March 2023)
+3FE49226IJJI87 (yaklaşık 2021)
+3FE49226IJJJ09 (28 Haziran 2022)
+3FE49226IJJL04 (12 Aralık 2022)
+3FE49226IJKI11 (30 Mart 2023)
 ```
 
 > **Not:** Tüm firmware'ler aynı 3.18.21 çekirdeğini kullanır.
@@ -192,8 +192,7 @@ JKI11 ve altında çalışmalıdır.
   --new-suser-password 'Strong123!'
 ```
 
-> Not: Şifre yalnızca sayılar, harfler ve özel karakterler içerebilir ]!#+,-/@_:=
-Password should be at least 10 characters
+> Not: Şifre yalnızca sayılar, harfler ve özel karakterler içerebilir ]!#+,-/@_:= Şifre en az 10 karakter olmalıdır
 Şifre en fazla 24 karakter olabilir
 İlk karakter özel karakter olamaz
 Şifre en az 1 harf, 1 rakam ve 1 özel karakter içermelidir
