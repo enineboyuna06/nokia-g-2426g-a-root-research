@@ -397,7 +397,7 @@ ritool set G984Serial xxxxxxxx
 ```
 ritool set OperatorID TRCL
 ```
-> Note: Tested with Nokia G-010G-R S/N and even router is O5 OLT did not send CREATE command. Should make more researches.
+> Note: Tested with Nokia G-010G-R S/N and even though the router is O5, OLT did not send CREATE command. Should make more researches.
 
 #### Make router generic
 
